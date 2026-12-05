@@ -1662,26 +1662,44 @@ curvature of the upper track.                                                   
 </p> 
 <p>   </figure>
 </p> 
-<p>   At the end, we did not get rid of the negative energy solutions. We can, however, interpret negative
-energy solutions as positive energy solutions for particles that travel back in time: </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} e^{-iEt} = e^{-i (-E) (-t)}, \end{equation}</div><a 
- id="x1-47004r65"></a> where <span class="mathjax-inline">\(-E\)</span> is positive. An
-electron travelling back in time is equivalent to a positron travelling forward in time. This is the
-<i>Feynman-Stüeckelberg</i> interpretation. We reverse the signs of energy and momentum: <div class="mathjax-env mathjax-equation">\begin{equation} \psi = v(p) e^{ip_\mu x^\mu }, \end{equation}</div><a 
- id="x1-47005r66"></a> leading to the
-following form of the Dirac equation for antiparticles: <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:Dirac_gamma_anti} (\gamma ^{\mu } p_{\mu } + m) v = 0 \implies (\not \!p + m) v = 0. \end{equation}</div><a 
- id="x1-47006r67"></a> This equation also has two positive (<span class="mathjax-inline">\(v^{(1)}, v^{(2)}\)</span>) and two
-negative value solutions (<span class="mathjax-inline">\(v^{(3)}, v^{(4)}\)</span>).
-<p>   We can replace the negative energy solutions (<span class="mathjax-inline">\(u^{(3)}, u^{(4)}\)</span>) of the particle equation with the positive energy
-solutions of the antiparticle equation: </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} v^{(1)}(p) = N \begin {pmatrix} \frac {p_x - i p_y}{E+m} \\ \frac {-p_z}{E+m} \\ 0 \\ 1 \end {pmatrix}; \quad v^{(2)}(p) = -N \begin {pmatrix} \frac {p_z}{E+m} \\ \frac {p_x + i p_y}{E+m} \\ 1 \\ 0 \end {pmatrix}. \end {aligned} \end{equation}</div><a 
- id="x1-47007r68"></a> We will mainly working with a set of four independent solutions <span class="mathjax-inline">\([u^{(1)}, u^{(2)}, v^{(1)}, v^{(2)}]\)</span>
-that all represent particles with positive energy.
+<p>   In the end, we did not get rid of the negative energy solutions. Dirac proposed a way around the
+problem of negative energy states by using the fact that spin-<span class="mathjax-inline">\(1/2\)</span> particles are fermions. The Pauli exclusion
+principle dictates that two fermions cannot occupy the same quantum state. Dirac proposed that all the
+negative energy states are occupied. This prevents electrons with positive energy from making disastrous
+transitions to states with <span class="mathjax-inline">\(E &lt; 0\)</span>. The infinite number of filled negative energy states is called the Dirac
+sea.
+</p> 
+<p>   If one of the states in the Dirac sea becomes unoccupied, it leaves behind a “hole”. Since a hole is the
+absence of a negative energy state, it effectively has positive energy. An electron has charge <span class="mathjax-inline">\(-e\)</span>, so the hole
+corresponding to its absence effectively has the opposite charge, <span class="mathjax-inline">\(+e\)</span>. Since both electrons and holes satisfy <span class="mathjax-inline">\(E^2 = p^2+m^2\)</span>,
+they have the same mass.
+</p> 
 <p>   At the time Dirac proposed his equation, no one had suggested a new particle with positive charge
 and the mass of an electron. In 1932, Carl Anderson was observing cosmic rays in a cloud chamber within
 a strong magnetic field. Some of the particles were bending in a way that indicated a positive charge, as
 seen in figure <a 
 href="#x1-47003r1">4.1<!--tex4ht:ref: fig:PositronDiscovery --></a>.
+</p> 
+<p>   Feynman and Stüeckelberg noted that one can reinterpret the positron as a negative energy electron
+moving backwards in time: </p> 
+<div class="mathjax-env mathjax-equation">\begin{equation} e^{-iEt} = e^{-i(-E)(-t)}, \end{equation}</div><a 
+ id="x1-47004r65"></a> where <span class="mathjax-inline">\(-E\)</span> is positive. An electron travelling backwards in time is equivalent to a
+positron travelling forwards in time.
+<p>   We reverse the signs of energy and momentum: </p> 
+<div class="mathjax-env mathjax-equation">\begin{equation} \psi = v(p) e^{ip_\mu x^\mu }, \end{equation}</div><a 
+ id="x1-47005r66"></a> leading to the following form of the Dirac equation
+for antiparticles: <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:Dirac_gamma_anti} (\gamma ^{\mu }p_{\mu }+m)v=0 \implies (\not \!p+m)v=0. \end{equation}</div><a 
+ id="x1-47006r67"></a>
+<p>   This equation also has two positive energy solutions, <span class="mathjax-inline">\(v^{(1)}\)</span> and <span class="mathjax-inline">\(v^{(2)}\)</span>, and two negative energy solutions, <span class="mathjax-inline">\(v^{(3)}\)</span> and
+<span class="mathjax-inline">\(v^{(4)}\)</span>.
+</p> 
+<p>   We can replace the negative energy solutions (<span class="mathjax-inline">\(u^{(3)},u^{(4)}\)</span>) of the particle equation with the positive energy
+solutions of the antiparticle equation: </p> 
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} v^{(1)}(p) &amp;= N \begin {pmatrix} \frac {p_x-ip_y}{E+m} \\ \frac {-p_z}{E+m} \\ 0 \\ 1 \end {pmatrix}; \\ v^{(2)}(p) &amp;= -N \begin {pmatrix} \frac {p_z}{E+m} \\ \frac {p_x+ip_y}{E+m} \\ 1 \\ 0 \end {pmatrix}. \end {aligned} \end{equation}</div><a 
+ id="x1-47007r68"></a>
+<p>   In what follows, we will mainly work with a set of four independent solutions, <span class="mathjax-inline">\([u^{(1)},u^{(2)},v^{(1)},v^{(2)}]\)</span>, which all
+represent positive energy states. The <span class="mathjax-inline">\(u\)</span> solutions describe particles, while the <span class="mathjax-inline">\(v\)</span> solutions describe
+antiparticles.
    
    </p> 
 
@@ -1717,6 +1735,8 @@ href="#x1-46007r58">4.58<!--tex4ht:ref: eq:stationary_dirac --></a> the energy o
  id="x1-49002r76"></a>
 commutes with <span class="mathjax-inline">\(\beta \)</span> and allows us to obtain the spin along the <span class="mathjax-inline">\(z\)</span>-axis (<span class="mathjax-inline">\(s_z\)</span>). We can then readily verify
 that, for the stationary electron solutions, the positive energy solution <span class="mathjax-inline">\(u^{(1)}\)</span> corresponds to <span class="mathjax-inline">\(s_z = 1/2\)</span> and <span class="mathjax-inline">\(u^{(2)}\)</span>
+                                                                                         
+                                                                                         
 corresponds to <span class="mathjax-inline">\(s_z = -1/2\)</span>, while for the negative energy solutions <span class="mathjax-inline">\(u^{(3)}\)</span> corresponds to <span class="mathjax-inline">\(s_z = 1/2\)</span> and <span class="mathjax-inline">\(u^{(4)}\)</span> corresponds to
 <span class="mathjax-inline">\(s_z = -1/2\)</span>.
 <p>   The spin operator does not commute with the Dirac Hamiltonian (see appendix <a 
@@ -1733,8 +1753,6 @@ positive helicity <span class="mathjax-inline">\(u_\uparrow \)</span> and <span 
 transformations for massive particles. This is because one can always boost to a different frame in which
 the 3-momentum is flipped but the spin remains the same.
    
-                                                                                         
-                                                                                         
    <h4 class="subsectionHead"><span class="titlemark">4.10   </span> <a 
 href="#QQ2-1-58" id="x1-500004.10">Chirality</a></h4>
 <p>The property of chirality is an important concept in the Standard Model, but unfortunately, unlike
@@ -5021,7 +5039,7 @@ while <span class="mathjax-inline">\(k\)</span> is summed over.
 momentum components also commute. We can therefore write the sum in terms of the anticommutator: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} (\not \!p^{\,2})_{ij} &amp;= \frac {1}{2}\sum _{\mu =0}^{3}\sum _{\nu =0}^{3} p_\mu p_\nu \Big [ (\gamma ^\mu \gamma ^\nu )_{ij} +(\gamma ^\nu \gamma ^\mu )_{ij} \Big ] \\ &amp;= \frac {1}{2}\sum _{\mu =0}^{3}\sum _{\nu =0}^{3} p_\mu p_\nu \{\gamma ^\mu ,\gamma ^\nu \}_{ij} \\ &amp;= \sum _{\mu =0}^{3}\sum _{\nu =0}^{3} p_\mu p_\nu g^{\mu \nu }\delta _{ij} \\ &amp;= p^2\delta _{ij}. \end {aligned} \end{equation}</div><a 
  id="x1-117004r28"></a>
-Here we used <div class="mathjax-env mathjax-equation*">\begin{equation*} \{\gamma ^\mu ,\gamma ^\nu \} = 2g^{\mu \nu }I, \qquad I_{ij}=\delta _{ij}. \end{equation*}</div>
+Here we used <div class="mathjax-env mathjax-equation*">\begin{equation*} \{\gamma ^\mu ,\gamma ^\nu \} = 2g^{\mu \nu }I, \ I_{ij}=\delta _{ij}. \end{equation*}</div>
                                                                                          
                                                                                          
    
