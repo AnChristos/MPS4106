@@ -1411,8 +1411,8 @@ probability and probability current (or flux) densities are related by the conti
 the Schrödinger equation <span class="mathjax-inline">\(i\frac {\partial }{\partial t} \psi = H \psi \)</span> (and its complex conjugate) leads to <div class="mathjax-env mathjax-equation">\begin{equation} \frac {\partial \rho }{\partial t} = -i \psi ^* H \psi + i \psi (H \psi )^* . \end{equation}</div><a 
  id="x1-41008r8"></a> The recipe can be expressed as
 multiplying the Schrödinger equation by <span class="mathjax-inline">\(-i\psi ^*\)</span> and its complex conjugate by <span class="mathjax-inline">\(-i\psi \)</span>, then subtracting. The
-motivation is that Hermitian terms, such as the potential term, cancel automatically, leaving only
-derivative contributions that can be written as a divergence, as required by the continuity equation,
+motivation is that real terms without derivatives, such as the potential <span class="mathjax-inline">\(V(\boldsymbol {x})\)</span>, cancel automatically, leaving
+only derivative contributions that can be written as a divergence, as required by the continuity equation,
 yielding a conserved current.
 <p>   In this case </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {\partial \rho }{\partial t} &amp;= -i \psi ^* H \psi + i \psi (H\psi )^* \\ &amp;= \frac {-i}{2m} \left ( -\psi ^* \nabla ^2 \psi + \psi \nabla ^2 \psi ^* \right ) \\ &amp;= \frac {-i}{2m} \nabla \cdot \left ( \psi \nabla \psi ^* - \psi ^* \nabla \psi \right ). \end {aligned} \end{equation}</div><a 
@@ -1709,7 +1709,7 @@ volume. For <span class="mathjax-inline">\(u^{(1)}\)</span>, this means: </p>
 equations: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \bar {u}(\gamma ^{\mu } p_{\mu } - m) &amp;= 0, \\ \bar {v}(\gamma ^{\mu } p_{\mu } + m) &amp;= 0, \end {aligned} \end{equation}</div><a 
  id="x1-48003r71"></a> we obtain the adjoint spinors <span class="mathjax-inline">\(\bar {u} \equiv u^\dagger \gamma ^0\)</span> and <span class="mathjax-inline">\(\bar {v} \equiv v^\dagger \gamma ^0\)</span>. It is useful to note that the spinors are orthogonal: <div class="mathjax-env mathjax-equation">\begin{equation} \bar {u}^{(1)}u^{(2)} = 0; \quad \bar {v}^{(1)}v^{(2)} = 0, \end{equation}</div><a 
  id="x1-48004r72"></a>
-normalized to the invariant mass: <div class="mathjax-env mathjax-equation">\begin{equation} \bar {u}^{(s)}u^{(s)} = 2m; \quad \bar {v}^{(s)} v^{(s)} = -2m, \end{equation}</div><a 
+normalised to the invariant mass: <div class="mathjax-env mathjax-equation">\begin{equation} \bar {u}^{(s)}u^{(s)} = 2m; \quad \bar {v}^{(s)} v^{(s)} = -2m, \end{equation}</div><a 
  id="x1-48005r73"></a> and obey the completeness relations for the sum of spin states:
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:completeness} \begin {aligned} \sum \limits _{s=1,2} u^{(s)} \bar {u}^{(s)} &amp;= \not \!{p}+m, \\ \sum \limits _{s=1,2} v^{(s)} \bar {v}^{(s)} &amp;= \not \!{p}-m. \end {aligned} \end{equation}</div><a 
  id="x1-48006r74"></a>
@@ -1725,18 +1725,19 @@ eigenvalues can allow us to distinguish the states.
 <div class="mathjax-env mathjax-equation">\begin{equation} \boldsymbol {S} = \frac {\boldsymbol {\Sigma }}{2} = \frac {1}{2} \begin {pmatrix} \boldsymbol {\sigma } &amp; 0 \\ 0 &amp; \boldsymbol {\sigma } \end {pmatrix}, \label {eq:Spin_operator} \end{equation}</div><a 
  id="x1-49001r75"></a>
 <p>   We will need an operator that commutes with the energy operator, and whose eigenvalues can
-distinguish the solutions. For stationary electrons <a 
-href="#x1-46007r58">4.58<!--tex4ht:ref: eq:stationary_dirac --></a> the energy operator is <span class="mathjax-inline">\(\beta m\)</span>. The operator </p> 
+distinguish the solutions. For stationary electrons (Eq. <a 
+href="#x1-46007r58">4.58<!--tex4ht:ref: eq:stationary_dirac --></a>) the energy operator is <span class="mathjax-inline">\(\beta m\)</span>. The operator </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} S_z = \frac {1}{2} \begin {pmatrix} \sigma _3 &amp; 0 \\ 0 &amp; \sigma _3 \end {pmatrix} = \frac {1}{2} \begin {pmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \end {pmatrix} \end{equation}</div><a 
  id="x1-49002r76"></a>
-commutes with <span class="mathjax-inline">\(\beta \)</span> and allows us to obtain the spin along the <span class="mathjax-inline">\(z\)</span>-axis (<span class="mathjax-inline">\(s_z\)</span>). We can then readily verify
-that, for the stationary electron solutions, the positive energy solution <span class="mathjax-inline">\(u^{(1)}\)</span> corresponds to <span class="mathjax-inline">\(s_z = 1/2\)</span> and <span class="mathjax-inline">\(u^{(2)}\)</span>
-corresponds to <span class="mathjax-inline">\(s_z = -1/2\)</span>, while for the negative energy solutions <span class="mathjax-inline">\(u^{(3)}\)</span> corresponds to <span class="mathjax-inline">\(s_z = 1/2\)</span> and <span class="mathjax-inline">\(u^{(4)}\)</span> corresponds to
-<span class="mathjax-inline">\(s_z = -1/2\)</span>.
+commutes with <span class="mathjax-inline">\(\beta \)</span> and allows us to obtain the spin along the <span class="mathjax-inline">\(z\)</span>-axis (<span class="mathjax-inline">\(s_z\)</span>). We can then readily verify that, for
+the stationary solutions, the particle spinors <span class="mathjax-inline">\(u^{(1)}\)</span> and <span class="mathjax-inline">\(u^{(2)}\)</span> correspond to <span class="mathjax-inline">\(s_z = +1/2\)</span> and <span class="mathjax-inline">\(s_z = -1/2\)</span>, respectively. For
+the negative-energy solutions, <span class="mathjax-inline">\(u^{(3)}\)</span> has eigenvalue <span class="mathjax-inline">\(s_z = +1/2\)</span> and <span class="mathjax-inline">\(u^{(4)}\)</span> has <span class="mathjax-inline">\(s_z = -1/2\)</span>; in the antiparticle interpretation
+the physical spin is reversed, so at rest these correspond to the antiparticle spinors <span class="mathjax-inline">\(v^{(2)}\)</span> (<span class="mathjax-inline">\(s_z = -1/2\)</span>) and <span class="mathjax-inline">\(v^{(1)}\)</span>
+(<span class="mathjax-inline">\(s_z = +1/2\)</span>).
 <p>   The spin operator does not commute with the Dirac Hamiltonian (see appendix <a 
 href="#x1-124000C">C<!--tex4ht:ref: sec:Appendix_Dirac --></a>). Hence, we need
 to find another operator whose eigenvalues can be used to distinguish the two states. For the general case
-the most useful is the <i>helicity</i> operator. Helicity is defined as the normalized spin projection along the
+the most useful is the <i>helicity</i> operator. Helicity is defined as the normalised spin projection along the
 direction of motion: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} h = \frac {\boldsymbol {S} \cdot \boldsymbol {p}}{|\boldsymbol {p}|}. \end{equation}</div><a 
  id="x1-49003r77"></a>
@@ -1745,7 +1746,11 @@ direction of motion: </p>
  id="x1-49004r78"></a> Helicity can be used to separate states with
 positive helicity <span class="mathjax-inline">\(u_\uparrow \)</span> and <span class="mathjax-inline">\(v_\uparrow \)</span> and with negative helicity <span class="mathjax-inline">\(u_\downarrow \)</span> and <span class="mathjax-inline">\(v_\downarrow \)</span>. For momentum along the <span class="mathjax-inline">\(z\)</span>-axis, <span class="mathjax-inline">\(\boldsymbol {p} = (0, 0, p)\)</span> with <span class="mathjax-inline">\(p &gt; 0\)</span>, the helicity
 operator reduces to <span class="mathjax-inline">\(\boldsymbol {S} \cdot \hat {\boldsymbol {p}} = S_z\)</span>, giving the spinor components in Table <a 
-href="#x1-49005r1">4.1<!--tex4ht:ref: tab:dirac_spinors --></a>.
+href="#x1-49005r1">4.1<!--tex4ht:ref: tab:dirac_spinors --></a> (where the listed helicity of <span class="mathjax-inline">\(v^{(1)}\)</span>
+                                                                                         
+                                                                                         
+and <span class="mathjax-inline">\(v^{(2)}\)</span> is that of the physical antiparticle, opposite to the eigenvalue of <span class="mathjax-inline">\(S_z\)</span> acting directly on
+<span class="mathjax-inline">\(v\)</span>).
    <div class="table">
                                                                                          
                                                                                          
@@ -1943,19 +1948,19 @@ href="#QQ2-1-62" id="x1-520004.12">Dirac Equation in Chiral Representation</a></
 Dirac equation for a massless fermion. Let’s switch, perhaps not surprisingly, to the chiral or Weyl
 representation: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \gamma ^5 = \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix}, \\gamma ^0 = \begin {pmatrix} 0 &amp; I \\ I &amp; 0 \end {pmatrix}, \\gamma ^i = \begin {pmatrix} 0 &amp; \sigma _i \\ -\sigma _i &amp; 0 \end {pmatrix}, \end{equation}</div><a 
- id="x1-52001r92"></a> where <span class="mathjax-inline">\(\gamma ^5\)</span> is diagonal, unlike the Dirac-Pauli representation where <span class="mathjax-inline">\(\gamma ^0\)</span> is diagonal.
-The physics is the same. The Dirac representation is more convenient for studying energy
-eigenvalues, while the chiral representation is more convenient for studying chirality eigenstates. We
-multiply Eq. (<a 
-href="#x1-46002r53">4.53<!--tex4ht:ref: eq:Dirac_gamma --></a>) from the left with <span class="mathjax-inline">\(\gamma ^5 \gamma ^0\)</span>: <div class="mathjax-env mathjax-equation">\begin{equation} (\gamma ^5 \gamma ^0 \gamma ^0 p_0 - \gamma ^5 \gamma ^0 \gamma ^i p_i) u = 0. \end{equation}</div><a 
- id="x1-52002r93"></a> Since <span class="mathjax-inline">\(\gamma ^0 \gamma ^0 = I\)</span> we have <div class="mathjax-env mathjax-equation">\begin{equation} (\gamma ^5 p_0 - \gamma ^5 \gamma ^0 \gamma ^i p_i) u = 0. \end{equation}</div><a 
- id="x1-52003r94"></a> This leads to: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \gamma ^5 E u &amp;= \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix} \begin {pmatrix} 0 &amp; I \\ I &amp; 0 \end {pmatrix} \begin {pmatrix} 0 &amp; \sigma _i \\ -\sigma _i &amp; 0 \end {pmatrix} p_i u \\ &amp;= \begin {pmatrix} 0 &amp; -I \\ I &amp; 0 \end {pmatrix} \begin {pmatrix} 0 &amp; \sigma _i \\ -\sigma _i &amp; 0 \end {pmatrix} p_i u . \end {aligned} \end{equation}</div><a 
- id="x1-52004r95"></a> The end result is: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix} E u &amp;= \begin {pmatrix} \sigma _i &amp; 0 \\ 0 &amp; \sigma _i \end {pmatrix} p_i u, \\ \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix} u &amp;= \begin {pmatrix} \sigma _i &amp; 0 \\ 0 &amp; \sigma _i \end {pmatrix} \frac {p_i}{E} u . \end {aligned} \end{equation}</div><a 
+ id="x1-52001r92"></a> where <span class="mathjax-inline">\(\gamma ^5\)</span> is diagonal, unlike the Dirac-Pauli representation where <span class="mathjax-inline">\(\gamma ^0\)</span> is diagonal. The physics
+is the same. The Dirac representation is more convenient for studying energy eigenvalues, while
+the chiral representation is more convenient for studying chirality eigenstates. We multiply
+Eq. (<a 
+href="#x1-46002r53">4.53<!--tex4ht:ref: eq:Dirac_gamma --></a>) (with <span class="mathjax-inline">\(m=0\)</span>) from the left with <span class="mathjax-inline">\(\gamma ^5 \gamma ^0\)</span>: <div class="mathjax-env mathjax-equation">\begin{equation} (\gamma ^5 \gamma ^0 \gamma ^0 p^0 - \gamma ^5 \gamma ^0 \gamma ^i p^i) u = 0. \end{equation}</div><a 
+ id="x1-52002r93"></a> Since <span class="mathjax-inline">\(\gamma ^0 \gamma ^0 = I\)</span> we have <div class="mathjax-env mathjax-equation">\begin{equation} (\gamma ^5 p^0 - \gamma ^5 \gamma ^0 \gamma ^i p^i) u = 0. \end{equation}</div><a 
+ id="x1-52003r94"></a> This leads to: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \gamma ^5 E u &amp;= \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix} \begin {pmatrix} 0 &amp; I \\ I &amp; 0 \end {pmatrix} \begin {pmatrix} 0 &amp; \sigma _i \\ -\sigma _i &amp; 0 \end {pmatrix} p^i u \\ &amp;= \begin {pmatrix} 0 &amp; -I \\ I &amp; 0 \end {pmatrix} \begin {pmatrix} 0 &amp; \sigma _i \\ -\sigma _i &amp; 0 \end {pmatrix} p^i u . \end {aligned} \end{equation}</div><a 
+ id="x1-52004r95"></a> The end result is: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix} E u &amp;= \begin {pmatrix} \sigma _i &amp; 0 \\ 0 &amp; \sigma _i \end {pmatrix} p^i u, \\ \begin {pmatrix} -I &amp; 0 \\ 0 &amp; I \end {pmatrix} u &amp;= \begin {pmatrix} \sigma _i &amp; 0 \\ 0 &amp; \sigma _i \end {pmatrix} \frac {p^i}{E} u . \end {aligned} \end{equation}</div><a 
  id="x1-52005r96"></a> Or in
 shorthand: <div class="mathjax-env mathjax-equation">\begin{equation} \gamma ^5 u = \left (\boldsymbol {\Sigma } \cdot \frac {\boldsymbol {p}}{E}\right ) u. \end{equation}</div><a 
- id="x1-52006r97"></a> Here, for massless particles <span class="mathjax-inline">\(E = |\boldsymbol {p}|\)</span>, so we have <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:ChiralityHelicityMassless} \gamma ^5 u = (\boldsymbol {\Sigma } \cdot \frac {\boldsymbol {p}}{|\boldsymbol {p}|}) u. \end{equation}</div><a 
- id="x1-52007r98"></a> Therefore, the effect of the chirality
-operator on the Dirac spinor for a massless particle is the same as the effect of the helicity
+ id="x1-52006r97"></a> Here, for positive-energy massless particles <span class="mathjax-inline">\(E = |\boldsymbol {p}|\)</span>, so we have <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:ChiralityHelicityMassless} \gamma ^5 u = (\boldsymbol {\Sigma } \cdot \frac {\boldsymbol {p}}{|\boldsymbol {p}|}) u. \end{equation}</div><a 
+ id="x1-52007r98"></a> Therefore, the effect of
+the chirality operator on the Dirac spinor for a massless particle is twice that of the helicity
 operator.
 <p>   The eigenvectors of the <span class="mathjax-inline">\(\gamma ^5\)</span> matrix are </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \left ( \begin {array}{r} 1 \\ 0 \\ 0 \\ 0 \end {array} \right ), \left ( \begin {array}{r} 0 \\ 1 \\ 0 \\ 0 \end {array} \right ), \left ( \begin {array}{r} 0 \\ 0 \\ 1 \\ 0 \end {array} \right ), \left ( \begin {array}{r} 0 \\ 0 \\ 0 \\ 1 \end {array} \right ). \end{equation}</div><a 
@@ -2052,49 +2057,42 @@ and pseudo-vector, and six for the antisymmetric tensor.
 id="TBL-5-1"><col 
 id="TBL-5-2"><col 
 id="TBL-5-3"><col 
-id="TBL-5-4"><col 
-id="TBL-5-5"></colgroup><tr  
+id="TBL-5-4"></colgroup><tr  
  style="vertical-align:baseline;" id="TBL-5-1-"><td  style="white-space:nowrap; text-align:left;" id="TBL-5-1-1"  
 class="td11">                    </td><td  style="white-space:nowrap; text-align:left;" id="TBL-5-1-2"  
 class="td11">  </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-1-3"  
 class="td11"> Components  </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-1-4"  
-class="td11">    Parity      </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-1-5"  
-class="td11"> Boson spin  </td>
+class="td11">    Parity      </td>
 </tr><tr  
  style="vertical-align:baseline;" id="TBL-5-2-"><td  style="white-space:nowrap; text-align:left;" id="TBL-5-2-1"  
 class="td11"> Scalar                      </td><td  style="white-space:nowrap; text-align:left;" id="TBL-5-2-2"  
 class="td11"> <span class="mathjax-inline">\(\bar {\psi }\psi \)</span> </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-2-3"  
 class="td11">      1         </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-2-4"  
-class="td11">      +         </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-2-5"  
-class="td11">     0        </td>
+class="td11">      +         </td>
 </tr><tr  
  style="vertical-align:baseline;" id="TBL-5-3-"><td  style="white-space:nowrap; text-align:left;" id="TBL-5-3-1"  
 class="td11"> Pseudo-scalar            </td><td  style="white-space:nowrap; text-align:left;" id="TBL-5-3-2"  
 class="td11"> <span class="mathjax-inline">\(\bar {\psi }\gamma ^5\psi \)</span> </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-3-3"  
 class="td11">      1         </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-3-4"  
-class="td11">      -          </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-3-5"  
-class="td11">     0        </td>
+class="td11">      -          </td>
 </tr><tr  
  style="vertical-align:baseline;" id="TBL-5-4-"><td  style="white-space:nowrap; text-align:left;" id="TBL-5-4-1"  
 class="td11"> Vector                      </td><td  style="white-space:nowrap; text-align:left;" id="TBL-5-4-2"  
 class="td11"> <span class="mathjax-inline">\(\bar {\psi }\gamma ^\mu \psi \)</span> </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-4-3"  
 class="td11">      4         </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-4-4"  
-class="td11"> space comp. <span class="mathjax-inline">\(-\)</span>  </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-4-5"  
-class="td11">     1        </td>
+class="td11"> space comp. <span class="mathjax-inline">\(-\)</span>  </td>
 </tr><tr  
  style="vertical-align:baseline;" id="TBL-5-5-"><td  style="white-space:nowrap; text-align:left;" id="TBL-5-5-1"  
 class="td11"> Axial-vector              </td><td  style="white-space:nowrap; text-align:left;" id="TBL-5-5-2"  
 class="td11"> <span class="mathjax-inline">\(\bar {\psi }\gamma ^5\gamma ^\mu \psi \)</span> </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-5-3"  
 class="td11">      4         </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-5-4"  
-class="td11"> space comp. <span class="mathjax-inline">\(+\)</span>  </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-5-5"  
-class="td11">     1        </td>
+class="td11"> space comp. <span class="mathjax-inline">\(+\)</span>  </td>
 </tr><tr  
  style="vertical-align:baseline;" id="TBL-5-6-"><td  style="white-space:nowrap; text-align:left;" id="TBL-5-6-1"  
 class="td11"> Antisymmetric tensor  </td><td  style="white-space:nowrap; text-align:left;" id="TBL-5-6-2"  
 class="td11"> <span class="mathjax-inline">\(\bar {\psi }\sigma ^{\mu \nu }\psi \)</span> </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-6-3"  
 class="td11">      6         </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-6-4"  
-class="td11">             </td><td  style="white-space:nowrap; text-align:center;" id="TBL-5-6-5"  
-class="td11">     2        </td></tr></table>             </div>
+class="td11">             </td></tr></table>                            </div>
 <a 
  id="x1-54013r3"></a>
 <figcaption class="caption" ><span class="id">Table 4.3: </span><span  
