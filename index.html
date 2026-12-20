@@ -2147,20 +2147,20 @@ space of states that have different numbers of particles (of each kind). Some ex
      </p> 
 </li>
      <li class="itemize">
-     <p><span class="mathjax-inline">\(\ket {p\ ; e^- }\)</span> particle, <span class="mathjax-inline">\(e^-\)</span>, with momentum p,
+     <p><span class="mathjax-inline">\(\ket {p\ ; e^- }\)</span> particle, <span class="mathjax-inline">\(e^-\)</span>, with momentum <span class="mathjax-inline">\(p\)</span>,
      </p> 
 </li>
      <li class="itemize">
-     <p><span class="mathjax-inline">\(\ket {\bar {p}\ ; e^+}\)</span> antiparticle, <span class="mathjax-inline">\(e^+\)</span>, with momentum p,
+     <p><span class="mathjax-inline">\(\ket {\bar {p}\ ; e^+}\)</span> antiparticle, <span class="mathjax-inline">\(e^+\)</span>, with momentum <span class="mathjax-inline">\(p\)</span>,
      </p> 
 </li>
      <li class="itemize">
      <p><span class="mathjax-inline">\(\ket {p_1,\bar {p}_2\ ; e^-, e^+}\)</span> pair of <span class="mathjax-inline">\(e^-\)</span>, <span class="mathjax-inline">\(e^+\)</span> with momenta <span class="mathjax-inline">\(p_1\)</span>, <span class="mathjax-inline">\(p_2\)</span>.</p> 
 </li></ul>
-<p>In general, the field operators (<span class="mathjax-inline">\(\phi (x)\)</span>, <span class="mathjax-inline">\(\psi (x)\)</span>, <span class="mathjax-inline">\(A^{\mu }(x)\)</span> etc) act on any state by adding or subtracting particles. The Hilbert
-space is now spanned by states defined as containing definite numbers of particles and/or
-antiparticles in each mode. If <span class="mathjax-inline">\(\Phi _n\)</span>, is a complete set of such states, then a measurement of particle
-numbers in an experiment will yield a probability for finding the system in state <span class="mathjax-inline">\(\Psi \)</span>, given by
+<p>In general, the field operators (<span class="mathjax-inline">\(\phi (x)\)</span>, <span class="mathjax-inline">\(\psi (x)\)</span>, <span class="mathjax-inline">\(A^{\mu }(x)\)</span> etc) act on any state by adding or subtracting particles. The Hilbert space
+is now spanned by states defined as containing definite numbers of particles and/or antiparticles in each
+mode. If <span class="mathjax-inline">\(\Phi _n\)</span>, is a complete set of such states, then a measurement of particle numbers in an
+experiment will yield a probability for finding a system in state <span class="mathjax-inline">\(\Psi \)</span> to be in state <span class="mathjax-inline">\(\Phi _n\)</span>, given by
 </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} P_n = |(\Phi _n , \Psi )|^2. \end{equation}</div><a 
  id="x1-56001r1"></a>
@@ -2176,7 +2176,7 @@ an antiparticle), and <span class="mathjax-inline">\(b^\dagger _{\mathbf {p},s}\
                                                                                          
 <i>destroys</i> a particle associated with <span class="mathjax-inline">\(u^s(p) e^{-ipx} \)</span> and <i>creates</i> an antiparticle associated with <span class="mathjax-inline">\(v^s(p) e^{ipx}\)</span>. Conversely, the
 operator <span class="mathjax-inline">\(\bar {\psi }(x)\)</span> <i>creates</i> a particle associated with <span class="mathjax-inline">\(\bar {u} e^{ipx}\)</span> and <i>destroys</i> an antiparticle associated with
-<span class="mathjax-inline">\(\bar {v e^{-ipx}}\)</span>.
+<span class="mathjax-inline">\(\bar {v} e^{-ipx}\)</span>.
 <p>   To complete the list, for a real scalar field describing spin-0 particles that are their own antiparticles </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \phi (x) = \int \frac {d^3 p}{(2\pi )^3 \sqrt {2E_p}} \left ( a_{\mathbf {p}} e^{-ipx} + a^\dagger _{\mathbf {p}} e^{ipx} \right ). \end{equation}</div><a 
  id="x1-56003r3"></a>
@@ -2264,30 +2264,31 @@ explicitly, this becomes <div class="mathjax-env mathjax-equation">\begin{equati
  id="x1-59004r21"></a>
 <p>   We now apply the Euler-Lagrange equations, treating <span class="mathjax-inline">\(\bar {\psi }_j\)</span> as the independent fields. For the first term, we
 obtain </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \sum _{j=1}^4 \frac {\partial \mathcal {L}}{\partial (\partial _\mu \bar {\psi }_j)} = 0, \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \frac {\partial \mathcal {L}}{\partial (\partial _\mu \bar {\psi }_j)} = 0 \quad (j = 1, 2, 3, 4), \end{equation}</div><a 
  id="x1-59005r22"></a> since the Lagrangian does not depend on derivatives of <span class="mathjax-inline">\(\bar {\psi }_j\)</span>.
 <p>   For the second term we obtain </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \sum \limits _{j=1}^4 \frac {\partial \mathcal {L}}{\partial \bar {\psi }_j} &amp;= \sum _{j=1}^4 \sum _{k=1}^4 \left [ (i \gamma ^\mu _{jk} \partial _\mu - m \delta _{jk}) \right ] \psi _k\\ &amp; = \frac {\partial }{\partial \bar {\psi }_1} \sum \limits _{k=1}^4 \bar {\psi }_1 \left [ (i \gamma ^\mu _{1k} \partial _\mu - m \delta _{1k}) \right ] \psi _k + \frac {\partial }{\partial \bar {\psi }_2} \sum \limits _{k=1}^4 \bar {\psi }_2 \left [ (i \gamma ^\mu _{2k} \partial _\mu - m \delta _{2k}) \right ] \psi _k \\ &amp;+\frac {\partial }{\partial \bar {\psi }_3} \sum \limits _{k=1}^4 \bar {\psi }_3 \left [ (i \gamma ^\mu _{3k} \partial _\mu - m \delta _{3k}) \right ] \psi _k +\frac {\partial }{\partial \bar {\psi }_4} \sum \limits _{k=1}^4 \bar {\psi }_4 \left [ (i \gamma ^\mu _{4k} \partial _\mu - m \delta _{4k}) \right ] \psi _k, \end {aligned} \end{equation}</div><a 
- id="x1-59006r23"></a> resulting in <div class="mathjax-env mathjax-equation">\begin{equation} (i \gamma ^\mu \partial _\mu - m) \psi . \end{equation}</div><a 
- id="x1-59007r24"></a> Plugging the above into the Euler-Lagrange equation we
-obtain <div class="mathjax-env mathjax-equation">\begin{equation} i \gamma ^\mu \partial _\mu \psi - m \psi = 0. \end{equation}</div><a 
- id="x1-59008r25"></a> That is the Dirac equation.
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {\partial \mathcal {L}}{\partial \bar {\psi }_j} &amp;= \sum _{k=1}^4 \left (i \gamma ^\mu _{jk} \partial _\mu - m \delta _{jk}\right ) \psi _k \quad (j = 1, 2, 3, 4), \end {aligned} \end{equation}</div><a 
+ id="x1-59006r23"></a> that is, <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {\partial \mathcal {L}}{\partial \bar {\psi }_1} &amp;= \sum _{k=1}^4 \left (i \gamma ^\mu _{1k} \partial _\mu - m \delta _{1k}\right ) \psi _k, \\ \frac {\partial \mathcal {L}}{\partial \bar {\psi }_2} &amp;= \sum _{k=1}^4 \left (i \gamma ^\mu _{2k} \partial _\mu - m \delta _{2k}\right ) \psi _k, \\ \frac {\partial \mathcal {L}}{\partial \bar {\psi }_3} &amp;= \sum _{k=1}^4 \left (i \gamma ^\mu _{3k} \partial _\mu - m \delta _{3k}\right ) \psi _k, \\ \frac {\partial \mathcal {L}}{\partial \bar {\psi }_4} &amp;= \sum _{k=1}^4 \left (i \gamma ^\mu _{4k} \partial _\mu - m \delta _{4k}\right ) \psi _k, \end {aligned} \end{equation}</div><a 
+ id="x1-59007r24"></a> resulting in <div class="mathjax-env mathjax-equation">\begin{equation} (i \gamma ^\mu \partial _\mu - m) \psi . \end{equation}</div><a 
+ id="x1-59008r25"></a> Plugging the above into the Euler-Lagrange
+equation we obtain <div class="mathjax-env mathjax-equation">\begin{equation} i \gamma ^\mu \partial _\mu \psi - m \psi = 0. \end{equation}</div><a 
+ id="x1-59009r26"></a> That is the Dirac equation.
 <p>   After establishing how the derivatives act on spinor fields, we can simplify the calculations. To find
 the equation of motion for the adjoint spinor <span class="mathjax-inline">\(\bar {\psi }\)</span>, we vary the Lagrangian with respect to <span class="mathjax-inline">\(\psi \)</span>. Treating <span class="mathjax-inline">\(\psi \)</span> and <span class="mathjax-inline">\(\bar {\psi }\)</span> as
 independent, the relevant derivatives are </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \frac {\partial \mathcal {L}}{\partial \psi } = - m \bar {\psi }, \\frac {\partial \mathcal {L}}{\partial (\partial _\mu \psi )} = i \bar {\psi } \gamma ^\mu . \end{equation}</div><a 
- id="x1-59009r26"></a> Plugging these into the Euler–Lagrange equation <div class="mathjax-env mathjax-equation">\begin{equation} \frac {\partial \mathcal {L}}{\partial \psi } - \partial _\mu \left ( \frac {\partial \mathcal {L}}{\partial (\partial _\mu \psi )} \right ) = 0 \end{equation}</div><a 
- id="x1-59010r27"></a> yields <div class="mathjax-env mathjax-equation">\begin{equation} - m \bar {\psi } - \partial _\mu ( i \bar {\psi } \gamma ^\mu ) = 0. \end{equation}</div><a 
- id="x1-59011r28"></a>
+ id="x1-59010r27"></a> Plugging these into the Euler–Lagrange equation <div class="mathjax-env mathjax-equation">\begin{equation} \frac {\partial \mathcal {L}}{\partial \psi } - \partial _\mu \left ( \frac {\partial \mathcal {L}}{\partial (\partial _\mu \psi )} \right ) = 0 \end{equation}</div><a 
+ id="x1-59011r28"></a> yields <div class="mathjax-env mathjax-equation">\begin{equation} - m \bar {\psi } - \partial _\mu ( i \bar {\psi } \gamma ^\mu ) = 0. \end{equation}</div><a 
+ id="x1-59012r29"></a>
 Rearranging, we obtain the adjoint Dirac equation (Eq. <a 
 href="#x1-45004r48">4.48<!--tex4ht:ref: eq:DiracAdjoint --></a>) <div class="mathjax-env mathjax-equation">\begin{equation} i \, \partial _\mu \bar {\psi } \, \gamma ^\mu + m \bar {\psi } = 0. \end{equation}</div><a 
- id="x1-59012r29"></a>
+ id="x1-59013r30"></a>
 <p>   Before leaving this section, let me point out that we can write the mass term <span class="mathjax-inline">\(m \bar {\psi } \psi \)</span> as </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} m \bar {\psi } \psi &amp;= m \bar {\psi } \left (\frac {1}{2} (1 + \gamma ^5) + \frac {1}{2} (1 - \gamma ^5) \right ) \psi \\ &amp;= m \bar {\psi } (P_R + P_L) \psi \\ &amp;= m (\bar {\psi } P_R \psi + \bar {\psi } P_L \psi ) \\ &amp;= m (\bar {\psi }_L \psi _R + \bar {\psi }_R \psi _L). \end {aligned} \end{equation}</div><a 
- id="x1-59013r30"></a> This is the same
-statement as the one at the end  <a 
-href="#x1-520004.12">4.12<!--tex4ht:ref: sec:Chirality_Mass --></a>. The mass term acts as a coupling that mixes the two chiral
-components.
+ id="x1-59014r31"></a> This is the same
+statement as the one at the end of Section <a 
+href="#x1-520004.12">4.12<!--tex4ht:ref: sec:Chirality_Mass --></a>. The mass term acts as a coupling that mixes the two
+chiral components.
    
    <h4 class="subsectionHead"><span class="titlemark">5.3   </span> <a 
 href="#QQ2-1-71" id="x1-600005.3">Noether’s Theorem</a></h4>
@@ -2306,7 +2307,7 @@ theorem: </p>
 <p>   We need to make a distinction between <i>internal</i> and <i>space-time symmetries</i>. Internal symmetries do
 not change the coordinates. They are of the form </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {symmetry_transf} \phi (x) \rightarrow \phi ^\prime (x) = \phi (x) + \alpha \Delta \phi (x), \end{equation}</div><a 
- id="x1-60001r31"></a> where <span class="mathjax-inline">\(\alpha \)</span> is some parameter that can be taken to
+ id="x1-60001r32"></a> where <span class="mathjax-inline">\(\alpha \)</span> is some parameter that can be taken to
 be small (that is, the symmetry is continuous) and <span class="mathjax-inline">\(\Delta \phi (x)\)</span> is the field deformation. For internal
 symmetries <span class="mathjax-inline">\(d^4x\)</span> is unchanged, so the invariance of the action is equivalent to the invariance of
 <span class="mathjax-inline">\(\mathcal {L}\)</span>.
@@ -2315,10 +2316,10 @@ href="#XPeskin:1995ev">10</a>, <a
 href="#XMaggiore:2005qv">13</a>]), that the current defined, up to an
 arbitrary constant, as </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:Noether_current} J^\mu = -\sum \limits _{n} \frac {\partial \mathcal {L}} {\partial (\partial _\mu \phi _n)} \, \Delta \phi _n \end{equation}</div><a 
- id="x1-60002r32"></a> is conserved: <div class="mathjax-env mathjax-equation">\begin{equation} \partial _\mu J^\mu = 0. \end{equation}</div><a 
- id="x1-60003r33"></a>
+ id="x1-60002r33"></a> is conserved: <div class="mathjax-env mathjax-equation">\begin{equation} \partial _\mu J^\mu = 0. \end{equation}</div><a 
+ id="x1-60003r34"></a>
 <p>   The other important distinction is between <i>local</i> and <i>global</i> symmetries. If <span class="mathjax-inline">\(\alpha \)</span> in Eq. <a 
-href="#x1-60001r31">5.31<!--tex4ht:ref: symmetry_transf --></a> is constant,
+href="#x1-60001r32">5.32<!--tex4ht:ref: symmetry_transf --></a> is constant,
 then we have a global symmetry. If the above transformation leaves the action invariant even when <span class="mathjax-inline">\(\alpha \)</span> is a
 function of <span class="mathjax-inline">\(x\)</span>, we have a local symmetry. Noether’s (first) theorem applies to continuous <i>global</i> symmetries;
 local symmetries instead lead to identities between the equations of motion (Noether’s second theorem)
@@ -2338,17 +2339,17 @@ href="#QQ2-1-72" id="x1-610005.4">QED Interactions and Gauge Invariance</a></h4>
    <h5 class="subsubsectionHead"><span class="titlemark">5.4.1   </span> <a 
 href="#QQ2-1-73" id="x1-620005.4.1">Global Phase Symmetry</a></h5>
 <p>The Dirac Lagrangian is invariant under the global phase transformation </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \psi \rightarrow \psi ^\prime = \psi e^{iaQ}. \end {aligned} \end{equation}</div><a 
- id="x1-62001r34"></a> Noting that a barred Dirac
-field transforms with the opposite phase from the original Dirac field, we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\mathcal {L} = \bar {\psi }i\gamma ^\mu \partial _\mu \psi - m \bar {\psi }\psi \\ &amp;\implies \bar {\psi } e^{-iaQ} i \gamma ^\mu \partial _\mu \psi e^{iaQ} - m\bar {\psi }e^{-iaQ} \psi e^{iaQ} \\ &amp; = \bar {\psi }i\gamma ^\mu \partial _\mu \psi - m \bar {\psi }\psi . \end {aligned} \end{equation}</div><a 
- id="x1-62002r35"></a> The existence of this
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \psi \rightarrow \psi ^\prime = \psi e^{i\alpha Q}. \end {aligned} \end{equation}</div><a 
+ id="x1-62001r35"></a> Noting that a barred Dirac
+field transforms with the opposite phase from the original Dirac field, we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\mathcal {L} = \bar {\psi }i\gamma ^\mu \partial _\mu \psi - m \bar {\psi }\psi \\ &amp;\implies \bar {\psi } e^{-i\alpha Q} i \gamma ^\mu \partial _\mu \psi e^{i\alpha Q} - m\bar {\psi }e^{-i\alpha Q} \psi e^{i\alpha Q} \\ &amp; = \bar {\psi }i\gamma ^\mu \partial _\mu \psi - m \bar {\psi }\psi . \end {aligned} \end{equation}</div><a 
+ id="x1-62002r36"></a> The existence of this
 global invariance allows us to study a simple example of a Noether current. Since, in infinitesimal form <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp; \psi ^\prime = (1+ i\alpha Q) \psi \\ &amp; \bar {\psi }^\prime = (1 - i\alpha Q) \bar {\psi } \\ \end {aligned} \end{equation}</div><a 
- id="x1-62003r36"></a>
+ id="x1-62003r37"></a>
 we can use <a 
-href="#x1-60002r32">5.32<!--tex4ht:ref: eq:Noether_current --></a> with <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp; \Delta \psi = iQ \psi \\ &amp; \Delta \bar {\psi } = -iQ \bar {\psi } \end {aligned} \end{equation}</div><a 
- id="x1-62004r37"></a> and <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\frac {\partial \mathcal {L}}{\partial (\partial _\mu \psi )} = i\bar {\psi }\gamma ^\mu \\ &amp;\frac {\partial \mathcal {L}}{\partial (\partial _\mu \bar {\psi })} = 0 \\ \end {aligned} \end{equation}</div><a 
- id="x1-62005r38"></a> leading to <div class="mathjax-env mathjax-equation">\begin{equation} J^\mu = -(i\bar {\psi }\gamma ^\mu )(iQ \psi ) = Q \bar {\psi }\gamma ^\mu \psi . \end{equation}</div><a 
- id="x1-62006r39"></a> We obtained a similar result to the one in section <a 
+href="#x1-60002r33">5.33<!--tex4ht:ref: eq:Noether_current --></a> with <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp; \Delta \psi = iQ \psi \\ &amp; \Delta \bar {\psi } = -iQ \bar {\psi } \end {aligned} \end{equation}</div><a 
+ id="x1-62004r38"></a> and <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\frac {\partial \mathcal {L}}{\partial (\partial _\mu \psi )} = i\bar {\psi }\gamma ^\mu \\ &amp;\frac {\partial \mathcal {L}}{\partial (\partial _\mu \bar {\psi })} = 0 \\ \end {aligned} \end{equation}</div><a 
+ id="x1-62005r39"></a> leading to <div class="mathjax-env mathjax-equation">\begin{equation} J^\mu = -(i\bar {\psi }\gamma ^\mu )(iQ \psi ) = Q \bar {\psi }\gamma ^\mu \psi . \end{equation}</div><a 
+ id="x1-62006r40"></a> We obtained a similar result to the one in section <a 
 href="#x1-450004.5">4.5<!--tex4ht:ref: DiracProbDensity --></a>. The
 interpretation, though, is not the same as we do not treat the fields as single particle probability
 amplitudes. These Noether currents have an interpretation relating to conservation of number of particles
@@ -2356,23 +2357,23 @@ or electric charge.
 <p>   At this point we can couple the conserved Noether current to the electromagnetic vector potential <span class="mathjax-inline">\(A_\mu \)</span> to
 obtain the QED Lagrangian: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \label {eq:QED_explicit} \mathcal {L} = \bar {\psi }i\gamma ^\mu \partial _\mu \psi - eQ \bar {\psi } \gamma ^\mu \psi A_\mu - m \bar {\psi }\psi - \frac {1}{4} F_{\mu \nu }F^{\mu \nu }. \end {aligned} \end{equation}</div><a 
- id="x1-62007r40"></a>
+ id="x1-62007r41"></a>
 <p>   The above includes the free Dirac Lagrangian </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \mathcal {L}_{\text {Dirac}} = \bar {\psi }i\gamma ^\mu \partial _\mu \psi - m \bar {\psi }\psi , \end {aligned} \end{equation}</div><a 
- id="x1-62008r41"></a> and the free Maxwell Lagrangian (see Appendix <a 
+ id="x1-62008r42"></a> and the free Maxwell Lagrangian (see Appendix <a 
 href="#x1-138000E">E<!--tex4ht:ref: sec:Appendix_Lagrangian --></a>)
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \mathcal {L}_{\text {Maxwell}} = -\frac {1}{4} F_{\mu \nu }F^{\mu \nu }. \end {aligned} \end{equation}</div><a 
- id="x1-62009r42"></a>
+ id="x1-62009r43"></a>
 <p>   The interaction term is </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \mathcal {L}_{\mathrm {int}} = - e Q \bar {\psi } \gamma ^\mu \psi A_\mu = - eJ^\mu _{\mathrm {em}}A_\mu . \end {aligned} \end{equation}</div><a 
- id="x1-62010r43"></a> In what follows, we will use the convention of <span class="mathjax-inline">\(e\)</span> being the elementary charge,
+ id="x1-62010r44"></a> In what follows, we will use the convention of <span class="mathjax-inline">\(e\)</span> being the elementary charge,
 with <span class="mathjax-inline">\(Q=-1\)</span> for the electron.
 <p>   We can use the following interpretation: The field <span class="mathjax-inline">\(\psi \)</span> contains terms that annihilate a fermion and create
 an anti-fermion. The field <span class="mathjax-inline">\(\bar {\psi }\)</span> contains terms that create fermions and annihilate anti-fermions. Similarly, the
-field <span class="mathjax-inline">\(A_\mu \)</span> contains terms that create and annihilate photons. For example, the process <span class="mathjax-inline">\(e^- e^+ \rightarrow \gamma \rightarrow \mu ^- \mu ^+\)</span> can be understood in
+field <span class="mathjax-inline">\(A_\mu \)</span> contains terms that create and annihilate photons. For example, the process <span class="mathjax-inline">\(e^- e^+ \rightarrow \mu ^- \mu ^+\)</span> can be understood in
 the following way: An electron and a positron can annihilate through the interaction term <span class="mathjax-inline">\(\bar {\psi }\gamma ^\mu \psi A_\mu \)</span>. The
 combination of fields removes the electron and positron from the initial state and produces a photon.
-That photon can then produce a muon anti-muon pair. For the process <span class="mathjax-inline">\(e^- \mu ^- \rightarrow \gamma \rightarrow e^- \mu ^-\)</span> we would say the <span class="mathjax-inline">\(\psi \)</span> annihilates the
+That photon can then produce a muon anti-muon pair. For the process <span class="mathjax-inline">\(e^- \mu ^- \rightarrow e^- \mu ^-\)</span> we would say the <span class="mathjax-inline">\(\psi \)</span> annihilates the
 incoming electron and <span class="mathjax-inline">\(\bar {\psi }\)</span> creates the outgoing electron, similarly for the muon, while <span class="mathjax-inline">\(A_\mu \)</span> describes the
 emission/absorption of a photon. We will later see how this picture is encoded in Feynman
 diagrams.
@@ -2384,21 +2385,21 @@ href="#QQ2-1-74" id="x1-630005.4.2">Gauge Invariance of QED</a></h5>
 <p>In section <a 
 href="#x1-380003.3">3.3<!--tex4ht:ref: sec:photon --></a> we saw that the existence of gauge transforms of the form </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} A_\mu \rightarrow A'_\mu = A_\mu - \partial _\mu \lambda (x), \end{equation}</div><a 
- id="x1-63001r44"></a> were essential in obtaining the
+ id="x1-63001r45"></a> were essential in obtaining the
 physical degrees of freedom of the photon.
 <p>   It is therefore crucial to check that the Lagrangian <a 
-href="#x1-62007r40">5.40<!--tex4ht:ref: eq:QED_explicit --></a> is invariant under gauge transforms. The
+href="#x1-62007r41">5.41<!--tex4ht:ref: eq:QED_explicit --></a> is invariant under gauge transforms. The
 gauge transform for the fermion fields is obtained by promoting the global <span class="mathjax-inline">\(U(1)\)</span> phase invariance to
 gauge, local phase, invariance </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:U(1)} \begin {aligned} \psi \rightarrow \psi ^\prime = \psi e^{ia(x)Q}, \end {aligned} \end{equation}</div><a 
- id="x1-63002r45"></a> where <span class="mathjax-inline">\(a(x)\)</span> is a function of the coordinates. The gauge transform
+ id="x1-63002r46"></a> where <span class="mathjax-inline">\(a(x)\)</span> is a function of the coordinates. The gauge transform
 for the gauge (vector) field is <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:EMGaugeTransf} A_\mu \rightarrow A_\mu ^\prime = A_\mu - \frac {1}{e}\partial _\mu a(x), \end{equation}</div><a 
- id="x1-63003r46"></a> where, with respect to Eq. <a 
+ id="x1-63003r47"></a> where, with respect to Eq. <a 
 href="#x1-37001r13">3.13<!--tex4ht:ref: eq:Maxwell_gauge_transf --></a>, we have <span class="mathjax-inline">\(a(x) = e \lambda (x)\)</span>. The tricky part
 seems to be the derivative acting on <span class="mathjax-inline">\(\psi \)</span> which transforms as <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\bar {\psi }i\gamma ^\mu \partial _\mu \psi \rightarrow \\ &amp;\bar {\psi } e^{-ia(x)Q} i \gamma ^\mu \partial _\mu (\psi e^{ia(x)Q}) \\ &amp; = \bar {\psi } e^{-ia(x)Q} i \gamma ^\mu \left (e^{ia(x)Q} \partial _\mu (\psi ) + \psi e^{ia(x)Q} iQ \partial _\mu a(x) \right ) \\ &amp; = \bar {\psi } i \gamma ^\mu \partial _\mu \psi - Q \bar {\psi } \gamma ^\mu \psi \partial _\mu a(x), \label {eq:QED_non_CovDeriv} \end {aligned} \end{equation}</div><a 
- id="x1-63004r47"></a> bringing an additional <span class="mathjax-inline">\(-Q \bar {\psi } \gamma ^\mu \psi \partial _\mu a(x)\)</span> term.
-But this term is cancelled by the transformations of the interaction term <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;- eQ \bar {\psi } \gamma ^\mu \psi A_\mu \rightarrow \\ &amp; -eQ \bar {\psi } e^{-ia(x)q} \gamma ^\mu \psi e^{ia(x)q} \left ( A_\mu - \frac {1}{e}\partial _\mu a(x) \right ) = \\ &amp;- eQ \bar {\psi } \gamma ^\mu \psi A_\mu + Q \bar {\psi } \gamma ^\mu \psi \partial _\mu a(x). \end {aligned} \end{equation}</div><a 
- id="x1-63005r48"></a> Notice that the
+ id="x1-63004r48"></a> bringing an additional <span class="mathjax-inline">\(-Q \bar {\psi } \gamma ^\mu \psi \partial _\mu a(x)\)</span> term.
+But this term is cancelled by the transformations of the interaction term <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;- eQ \bar {\psi } \gamma ^\mu \psi A_\mu \rightarrow \\ &amp; -eQ \bar {\psi } e^{-ia(x)Q} \gamma ^\mu \psi e^{ia(x)Q} \left ( A_\mu - \frac {1}{e}\partial _\mu a(x) \right ) = \\ &amp;- eQ \bar {\psi } \gamma ^\mu \psi A_\mu + Q \bar {\psi } \gamma ^\mu \psi \partial _\mu a(x). \end {aligned} \end{equation}</div><a 
+ id="x1-63005r49"></a> Notice that the
 addition of a mass term <span class="mathjax-inline">\(\propto \frac {1}{2} A_\mu A^\mu \)</span> in the Lagrangian would have spoiled the gauge invariance of the
 theory.
    
@@ -2422,11 +2423,11 @@ incorporating the weak and strong interactions, where no classical analogue exis
 <p>   As we have seen in the previous section, when starting from the free Dirac Lagrangian, the
 problematic term is the derivative <span class="mathjax-inline">\(\partial _\mu \)</span>. </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\bar {\psi }i\gamma ^\mu \partial _\mu \psi \rightarrow \\ &amp;\bar {\psi } e^{-ia(x)Q} i \gamma ^\mu \partial _\mu (\psi e^{ia(x)Q}) \\ &amp; = \bar {\psi } e^{-ia(x)Q} i \gamma ^\mu \left (e^{ia(x)Q} \partial _\mu (\psi ) + \psi e^{ia(x)Q} iQ \partial _\mu a(x) \right ) \\ &amp; = \bar {\psi } i \gamma ^\mu \partial _\mu \psi - Q \bar {\psi } \gamma ^\mu \psi \partial _\mu a(x), \end {aligned} \end{equation}</div><a 
- id="x1-64001r49"></a>
+ id="x1-64001r50"></a>
 <p>   We introduce the <i>covariant derivative</i> </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} D_\mu \psi = (\partial _\mu + ieQA_\mu ) \psi , \end {aligned} \end{equation}</div><a 
- id="x1-64002r50"></a> that transforms the same way as <span class="mathjax-inline">\(\psi \)</span>: <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:CovariantDerivTransf} \begin {aligned} D_\mu \psi \rightarrow (D_\mu \psi )^\prime = e^{ia(x)Q} D_\mu \psi . \end {aligned} \end{equation}</div><a 
- id="x1-64003r51"></a>
+ id="x1-64002r51"></a> that transforms the same way as <span class="mathjax-inline">\(\psi \)</span>: <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:CovariantDerivTransf} \begin {aligned} D_\mu \psi \rightarrow (D_\mu \psi )^\prime = e^{ia(x)Q} D_\mu \psi . \end {aligned} \end{equation}</div><a 
+ id="x1-64003r52"></a>
 <p>   The need for the covariant derivative becomes clearer if we consider that in the derivative, we have <span class="mathjax-inline">\(\psi (x+\epsilon ) - \psi (x)\)</span>.
 In order to subtract values of <span class="mathjax-inline">\(\psi (x)\)</span> in neighbouring points we need to compensate for the difference in
 phase transformation from point to point. In this sense the gauge field plays the role of a
@@ -2434,23 +2435,23 @@ connection that allows us to compare values of the <span class="mathjax-inline">
 phases.
 </p> 
 <p>   We can now use Eq. <a 
-href="#x1-64003r51">5.51<!--tex4ht:ref: eq:CovariantDerivTransf --></a> to derive the gauge transformation for <span class="mathjax-inline">\(A_\mu \)</span>. We have for the primed covariant
+href="#x1-64003r52">5.52<!--tex4ht:ref: eq:CovariantDerivTransf --></a> to derive the gauge transformation for <span class="mathjax-inline">\(A_\mu \)</span>. We have for the primed covariant
 derivative </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} (D_\mu \psi )^\prime &amp;= (\partial _\mu + ieQA^\prime _\mu ) \psi ^\prime \\ &amp;= (\partial _\mu + ieQA^\prime _\mu ) \psi \exp [ia(x)Q]\\ &amp;= \exp [ia(x)Q] \partial _\mu \psi + iQ (\partial _\mu a(x)) \exp [ia(x)Q] \psi + ie Q \exp [ia(x)Q] A^\prime _\mu \psi , \end {aligned} \end{equation}</div><a 
- id="x1-64004r52"></a> which should be equal to <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \exp [ia(x)Q] D_\mu \psi &amp;= \exp [ia(x)Q] (\partial _\mu + ieQA_\mu )\psi \\ &amp;= \exp [ia(x)Q] \partial _\mu \psi + ie Q \exp [ia(x)Q] A_\mu \psi . \end {aligned} \end{equation}</div><a 
- id="x1-64005r53"></a> Therefore we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;ie Q \exp [ia(x)Q] A^\prime _\mu \psi = ie Q \exp [ia(x)Q] A_\mu \psi - iQ (\partial _\mu a(x)) \exp [ia(x)Q] \psi \\ &amp;\implies e \exp [ia(x)Q] A^\prime _\mu \psi = e \exp [ia(x)Q] A_\mu \psi - \exp [ia(x)Q] (\partial _\mu a(x)) \psi \\ &amp;\implies A^\prime _\mu = A_\mu - \frac {1}{e} \partial _\mu a(x). \end {aligned} \end{equation}</div><a 
- id="x1-64006r54"></a>
+ id="x1-64004r53"></a> which should be equal to <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \exp [ia(x)Q] D_\mu \psi &amp;= \exp [ia(x)Q] (\partial _\mu + ieQA_\mu )\psi \\ &amp;= \exp [ia(x)Q] \partial _\mu \psi + ie Q \exp [ia(x)Q] A_\mu \psi . \end {aligned} \end{equation}</div><a 
+ id="x1-64005r54"></a> Therefore we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;ie Q \exp [ia(x)Q] A^\prime _\mu \psi = ie Q \exp [ia(x)Q] A_\mu \psi - iQ (\partial _\mu a(x)) \exp [ia(x)Q] \psi \\ &amp;\implies e \exp [ia(x)Q] A^\prime _\mu \psi = e \exp [ia(x)Q] A_\mu \psi - \exp [ia(x)Q] (\partial _\mu a(x)) \psi \\ &amp;\implies A^\prime _\mu = A_\mu - \frac {1}{e} \partial _\mu a(x). \end {aligned} \end{equation}</div><a 
+ id="x1-64006r55"></a>
 <p>   It is also useful to note the following relationship between the field strength tensor and the covariant
 derivative: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:QED_Field_Tensor} \begin {aligned} \ [D_\mu , D_\nu ] &amp;= [(\partial _\mu + ieQA_\mu ), (\partial _\nu + ieQA_\nu )] \\ &amp;= [\partial _\mu , \partial _\nu ] + iQe [\partial _\mu , A_\nu ] + iQe [A_\mu , \partial _\nu ] - e^2 Q^2 [A_\mu , A_\nu ] \\ &amp;= iQe [\partial _\mu , A_\nu ] + iQe [A_\mu , \partial _\nu ] \\ &amp;= iQe (\partial _\mu A_\nu - \partial _\nu A_\mu ) = iQe F_{\mu \nu }. \end {aligned} \end{equation}</div><a 
- id="x1-64007r55"></a> Here we used the fact that <span class="mathjax-inline">\([\partial _\mu , \partial _\nu ] = 0\)</span>, <span class="mathjax-inline">\([A_\mu , A_\nu ] = 0\)</span>, and the product rule for commutators: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \ [\partial _\mu , f(x)] \psi (x) &amp;= \partial _\mu \Big ( f(x) \psi (x) \Big ) - f(x) \Big ( \partial _\mu \psi (x) \Big ) \\ &amp;= \Big ( \partial _\mu f(x) \Big ) \psi (x) + f(x) \Big ( \partial _\mu \psi (x) \Big ) - f(x) \Big ( \partial _\mu \psi (x) \Big ) \\ &amp;= \Big ( \partial _\mu f(x) \Big ) \psi (x). \end {aligned} \end{equation}</div><a 
- id="x1-64008r56"></a> The end result is <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} F_{\mu \nu } Q = \frac {1}{ie} [D_\mu ,D_\nu ]. \end {aligned} \end{equation}</div><a 
- id="x1-64009r57"></a> As we
+ id="x1-64007r56"></a> Here we used the fact that <span class="mathjax-inline">\([\partial _\mu , \partial _\nu ] = 0\)</span>, <span class="mathjax-inline">\([A_\mu , A_\nu ] = 0\)</span>, and the product rule for commutators: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \ [\partial _\mu , f(x)] \psi (x) &amp;= \partial _\mu \Big ( f(x) \psi (x) \Big ) - f(x) \Big ( \partial _\mu \psi (x) \Big ) \\ &amp;= \Big ( \partial _\mu f(x) \Big ) \psi (x) + f(x) \Big ( \partial _\mu \psi (x) \Big ) - f(x) \Big ( \partial _\mu \psi (x) \Big ) \\ &amp;= \Big ( \partial _\mu f(x) \Big ) \psi (x). \end {aligned} \end{equation}</div><a 
+ id="x1-64008r57"></a> The end result is <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} F_{\mu \nu } Q = \frac {1}{ie} [D_\mu ,D_\nu ]. \end {aligned} \end{equation}</div><a 
+ id="x1-64009r58"></a> As we
 mentioned already terms <span class="mathjax-inline">\(\propto A_\mu A^\mu \)</span> are not gauge invariant. The simplest gauge invariant scalar term that we can
 include is <span class="mathjax-inline">\(\propto F_{\mu \nu } F^{\mu \nu }\)</span>.
 <p>   The QED Lagrangian becomes: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \mathcal {L} = \bar {\psi }(i\gamma ^\mu D_\mu - m)\psi - \frac {1}{4} F_{\mu \nu }F^{\mu \nu }. \end {aligned} \end{equation}</div><a 
- id="x1-64010r58"></a> In summary, by demanding gauge invariance under <span class="mathjax-inline">\(U(1)\)</span>, the gauge
+ id="x1-64010r59"></a> In summary, by demanding gauge invariance under <span class="mathjax-inline">\(U(1)\)</span>, the gauge
 transformations of <span class="mathjax-inline">\(A_\mu \)</span> and the form of the field tensor <span class="mathjax-inline">\(F_{\mu \nu }\)</span> can be derived via the covariant derivative and its
 properties. The only reference to classical electromagnetism comes from the choice of the constant <span class="mathjax-inline">\(-\frac {1}{4}\)</span> in
 front of <span class="mathjax-inline">\(F_{\mu \nu } F^{\mu \nu }\)</span>. A different constant would lead to a different normalization of the gauge field. The rest of the
@@ -2462,10 +2463,10 @@ href="#QQ2-1-76" id="x1-650005.5">What Terms to Include in the Lagrangian?</a></
 physics that <span class="mathjax-inline">\(L\)</span> has units of energy, which in our system of units is equivalent to units of mass, therefore it
 has mass dimensionality {1}. As <span class="mathjax-inline">\(dx\)</span> has units of length or <span class="mathjax-inline">\(\mathrm {mass}^{-1}\)</span>, <span class="mathjax-inline">\(d^3\boldsymbol {x}\)</span> has units of mass<span class="mathjax-inline">\(^{-3}\)</span>. Since </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} L = \int \mathcal {L} d^3\boldsymbol {x}, \end{equation}</div><a 
- id="x1-65001r59"></a> it follows that <span class="mathjax-inline">\(\mathcal {L}\)</span> has
+ id="x1-65001r60"></a> it follows that <span class="mathjax-inline">\(\mathcal {L}\)</span> has
 mass dimensionality {4}. The same result can be derived by requiring the action to be dimensionless;
 recall <span class="mathjax-inline">\(dt\)</span> has units of time or <span class="mathjax-inline">\(\mathrm {mass}^{-1}\)</span>. <div class="mathjax-env mathjax-equation">\begin{equation} S = \int L dt = \int \mathcal {L} d^4x, \end{equation}</div><a 
- id="x1-65002r60"></a> After establishing that the mass dimensionality of <span class="mathjax-inline">\(\mathcal {L}\)</span> is {4}, of <span class="mathjax-inline">\(S\)</span> is {0} and of <span class="mathjax-inline">\(dx\)</span>
+ id="x1-65002r61"></a> After establishing that the mass dimensionality of <span class="mathjax-inline">\(\mathcal {L}\)</span> is {4}, of <span class="mathjax-inline">\(S\)</span> is {0} and of <span class="mathjax-inline">\(dx\)</span>
 is {-1}, we can evaluate the mass dimensionality of all fields and couplings in a theory. It is
 easier to start from the kinetic terms of the free Lagrangian equations we have analysed
 before. Since <span class="mathjax-inline">\(\partial _{\mu }\)</span> has mass dimensionality {1} we can see that the scalar and vector boson fields <span class="mathjax-inline">\(\phi \)</span>, <span class="mathjax-inline">\(A^{\mu }\)</span>
@@ -2564,9 +2565,9 @@ energy. This is because we need to define the physical parameters at a specific 
 process being measured.
 </p> 
 <p>   Although the proof is complicated, the criterion for renormalisability is quite simple: the Lagrangian
-should have terms with either positive mass dimension or be dimensionless [<a 
-href="#XMaggiore:2005qv">13</a>]. A Lagrangian with terms
-whose couplings have negative mass dimensions is not renormalisable.
+should have coupling terms with either positive mass dimension or be dimensionless [<a 
+href="#XMaggiore:2005qv">13</a>]. A Lagrangian
+with terms whose couplings have negative mass dimensions is not renormalisable.
 </p> 
 <p>   It should be noted that the distinction between renormalisable and non-renormalisable theories can be
 more technical than physical. For example, QED is a renormalisable theory, and so we could hope that it
@@ -4320,7 +4321,7 @@ analogy with QED, the gauge field Lagrangian has the form </p>
 <div class="mathjax-env mathjax-equation">\begin{equation} \mathcal {L}_{\mathrm {gauge}} = -\frac {1}{4} F_{\mu \nu }^a F_a^{\mu \nu }, \end{equation}</div><a 
  id="x1-94007r7"></a> with an implied sum over the <span class="mathjax-inline">\(a\)</span>
 generators. This can be achieved via Eq. (<a 
-href="#x1-64007r55">5.55<!--tex4ht:ref: eq:QED_Field_Tensor --></a>); in this case Eq. (<a 
+href="#x1-64007r56">5.56<!--tex4ht:ref: eq:QED_Field_Tensor --></a>); in this case Eq. (<a 
 href="#x1-94006r6">9.6<!--tex4ht:ref: eq:group_algebra --></a>) implies the form <div class="mathjax-env mathjax-equation">\begin{equation} F_{\mu \nu }^a = \partial _\mu W_\nu ^a - \partial _\nu W_\mu ^a - g f^{abc} W_\mu ^b W_\nu ^c, \end{equation}</div><a 
  id="x1-94008r8"></a>
 meaning that we obtain an extra term. This term relates to self-interactions between the gauge
