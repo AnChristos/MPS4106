@@ -254,24 +254,20 @@ class="enumerate-enumitem">The state of a quantum system is described by a vecto
 class="enumerate-enumitem">Physical observables are represented by Hermitian operators (matrices) <span class="mathjax-inline">\(A\)</span>, obeying <span class="mathjax-inline">\(A^\dagger = A\)</span>. This ensures
      that the eigenvalues <span class="mathjax-inline">\(a_1, \dots , a_n\)</span> of <span class="mathjax-inline">\(A\)</span> are real, so they can represent the possible outcomes of a measurement
      and carry its physical units. Any observable <span class="mathjax-inline">\(A\)</span> can be written in terms of its eigenvalues and
-     eigenstates as <div class="mathjax-env mathjax-equation">\begin{equation} A = \sum _j a_j \, \ket {a_j}\bra {a_j}, \end{equation}</div><a 
- id="x1-9001r1"></a> where the <span class="mathjax-inline">\(\ket {a_j}\)</span> are the dimensionless, orthonormal eigenstates corresponding to <span class="mathjax-inline">\(a_j\)</span>, and
+     eigenstates as <div class="mathjax-env mathjax-equation*">\begin{equation*} A = \sum _j a_j \, \ket {a_j}\bra {a_j}, \end{equation*}</div> where the <span class="mathjax-inline">\(\ket {a_j}\)</span> are the dimensionless, orthonormal eigenstates corresponding to <span class="mathjax-inline">\(a_j\)</span>, and
      each <span class="mathjax-inline">\(\ket {a_j}\bra {a_j}\)</span> projects a state onto <span class="mathjax-inline">\(\ket {a_j}\)</span>.
      </dd><dt class="enumerate-enumitem">
    3: </dt><dd 
 class="enumerate-enumitem">Changes in the state of an isolated quantum system are described by unitary operators <span class="mathjax-inline">\(U\)</span>, obeying <span class="mathjax-inline">\(U^\dagger = U^{-1}\)</span>,
      which keep <span class="mathjax-inline">\(\ket {\psi }\)</span> of unit length. For a time-independent Hamiltonian <span class="mathjax-inline">\(H\)</span> (the energy operator), we can
-     write <span class="mathjax-inline">\(U(t) = \exp (-iHt/\hbar )\)</span>. This leads to the Schrödinger equation for the state: <div class="mathjax-env mathjax-equation">\begin{equation} i\hbar \frac {d}{dt}\ket {\psi (t)} = H\ket {\psi (t)}. \end{equation}</div><a 
- id="x1-9002r2"></a> If <span class="mathjax-inline">\(U(t)\)</span> is known, we can write the evolved
+     write <span class="mathjax-inline">\(U(t) = \exp (-iHt/\hbar )\)</span>. This leads to the Schrödinger equation for the state: <div class="mathjax-env mathjax-equation*">\begin{equation*} i\hbar \frac {d}{dt}\ket {\psi (t)} = H\ket {\psi (t)}. \end{equation*}</div> If <span class="mathjax-inline">\(U(t)\)</span> is known, we can write the evolved
      state directly as <span class="mathjax-inline">\(\ket {\psi (t)} = U(t)\ket {\psi (0)}\)</span>.
      </dd><dt class="enumerate-enumitem">
    4: </dt><dd 
 class="enumerate-enumitem">When measuring an observable <span class="mathjax-inline">\(A\)</span> with eigenvalues <span class="mathjax-inline">\(a_1, \dots , a_n\)</span> on a system in state <span class="mathjax-inline">\(\ket {\psi }\)</span>, the probability of getting
      outcome <span class="mathjax-inline">\(a_j\)</span> is the squared modulus of the scalar product between the eigenstate and the state (the
-     Born rule): <div class="mathjax-env mathjax-equation">\begin{equation} \operatorname {Pr}(a_j) = |\bra {a_j}\ket {\psi }|^2. \end{equation}</div><a 
- id="x1-9003r3"></a> The expectation value of <span class="mathjax-inline">\(A\)</span> in state <span class="mathjax-inline">\(\ket {\psi }\)</span> is the weighted sum over the eigenvalues:
-     <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \langle A \rangle &amp;= \sum _j a_j \operatorname {Pr}(a_j) = \sum _j a_j \bra {\psi }\ket {a_j}\bra {a_j}\ket {\psi } \\ &amp;= \bra {\psi } \left ( \sum _j a_j \ket {a_j}\bra {a_j} \right ) \ket {\psi } = \bra {\psi }A\ket {\psi }. \end {aligned} \end{equation}</div><a 
- id="x1-9004r4"></a>
+     Born rule): <div class="mathjax-env mathjax-equation*">\begin{equation*} \operatorname {Pr}(a_j) = |\bra {a_j}\ket {\psi }|^2. \end{equation*}</div> The expectation value of <span class="mathjax-inline">\(A\)</span> in state <span class="mathjax-inline">\(\ket {\psi }\)</span> is the weighted sum over the eigenvalues:
+     <div class="mathjax-env mathjax-equation*">\begin{equation*} \begin {aligned} \langle A \rangle &amp;= \sum _j a_j \operatorname {Pr}(a_j) = \sum _j a_j \bra {\psi }\ket {a_j}\bra {a_j}\ket {\psi } \\ &amp;= \bra {\psi } \left ( \sum _j a_j \ket {a_j}\bra {a_j} \right ) \ket {\psi } = \bra {\psi }A\ket {\psi }. \end {aligned} \end{equation*}</div>
      </dd><dt class="enumerate-enumitem">
    5: </dt><dd 
 class="enumerate-enumitem">Immediately after an ideal measurement of an observable gives outcome <span class="mathjax-inline">\(a_j\)</span>, the system
@@ -321,11 +317,8 @@ approximation.
 </p> 
 <p>   Now we can state the recipe you have used in past years. You start from the classical Hamiltonian of
 a single particle moving in a potential <span class="mathjax-inline">\(V(\mathbf {x})\)</span>, </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} H = \frac {\mathbf {p}^2}{2m} + V(\mathbf {x}), \end{equation}</div><a 
- id="x1-11001r5"></a> quantise it into the Schrödinger equation, setting <span class="mathjax-inline">\(\hbar = 1\)</span>, <div class="mathjax-env mathjax-equation">\begin{equation} i \frac {\partial \psi }{\partial t} = -\frac {1}{2m}\nabla ^2 \psi + V(\mathbf {x})\psi , \end{equation}</div><a 
- id="x1-11002r6"></a> and use the
-unperturbed solutions in the first-order formula <div class="mathjax-env mathjax-equation">\begin{equation} \mathcal {M}_{fi} = \langle \psi _f | V | \psi _i \rangle = \int \psi _f^*(\mathbf {x}) V(\mathbf {x}) \psi _i(\mathbf {x}) \, d^3\mathbf {x} \end{equation}</div><a 
- id="x1-11003r7"></a> to obtain the transition amplitude between two
+<div class="mathjax-env mathjax-equation*">\begin{equation*} H = \frac {\mathbf {p}^2}{2m} + V(\mathbf {x}), \end{equation*}</div> quantise it into the Schrödinger equation, setting <span class="mathjax-inline">\(\hbar = 1\)</span>, <div class="mathjax-env mathjax-equation*">\begin{equation*} i \frac {\partial \psi }{\partial t} = -\frac {1}{2m}\nabla ^2 \psi + V(\mathbf {x})\psi , \end{equation*}</div> and use the
+unperturbed solutions in the first-order formula <div class="mathjax-env mathjax-equation*">\begin{equation*} \mathcal {M}_{fi} = \langle \psi _f | V | \psi _i \rangle = \int \psi _f^*(\mathbf {x}) V(\mathbf {x}) \psi _i(\mathbf {x}) \, d^3\mathbf {x} \end{equation*}</div> to obtain the transition amplitude between two
 quantum states.
 <p>   Where Newtonian mechanics adds forces as vectors, quantum mechanics sums complex
 amplitudes and takes the squared magnitude of the total amplitude only at the end to obtain
@@ -429,17 +422,13 @@ electromagnetic interaction, weak charge for the weak interaction, and colour ch
 strong interaction. An elementary particle can carry more than one of these charges. The
 interactions are mediated by photons, the weak bosons, and gluons, respectively. In the four-line
 Lagrangian, the first term </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} -\frac {1}{4}F_{\mu \nu }F^{\mu \nu } \end{equation}</div><a 
- id="x1-13001r8"></a> describes these force carriers, and the second term <div class="mathjax-env mathjax-equation">\begin{equation} \bar {\psi }(i\gamma ^\mu D_\mu )\psi , \end{equation}</div><a 
- id="x1-13002r9"></a> where the “slash”
+<div class="mathjax-env mathjax-equation*">\begin{equation*} -\frac {1}{4}F_{\mu \nu }F^{\mu \nu } \end{equation*}</div> describes these force carriers, and the second term <div class="mathjax-env mathjax-equation*">\begin{equation*} \bar {\psi }(i\gamma ^\mu D_\mu )\psi , \end{equation*}</div> where the “slash”
 notation is expanded, describes the matter particles and their interactions with the force
 carriers.
 <p>   The Higgs field gives mass to the weak bosons and to the fermions that interact with it, while
 leaving the photon and gluon massless. The third term, </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} y \bar {\psi } \psi \phi , \end{equation}</div><a 
- id="x1-13003r10"></a> describes the interaction between the Higgs
-field and the fermions and sets their masses, while the last term, <div class="mathjax-env mathjax-equation">\begin{equation} |D_\mu \phi |^2 - V(\phi ), \end{equation}</div><a 
- id="x1-13004r11"></a> describes the Higgs field itself and its
+<div class="mathjax-env mathjax-equation*">\begin{equation*} y \bar {\psi } \psi \phi , \end{equation*}</div> describes the interaction between the Higgs
+field and the fermions and sets their masses, while the last term, <div class="mathjax-env mathjax-equation*">\begin{equation*} |D_\mu \phi |^2 - V(\phi ), \end{equation*}</div> describes the Higgs field itself and its
 interactions with the weak bosons. Composite states such as protons and neutrons have no fields of their
 own in this Lagrangian, so under Weinberg’s criterion they are not elementary in the Standard
 Model.
@@ -460,8 +449,7 @@ quantum-mechanical amplitude describing essentially all phenomena involving elec
 photons.
 </p> 
 <p>   The Lagrangian density of QED is </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \mathcal {L} = \underbrace {\bar {\psi }(i\gamma ^\mu \partial _\mu - m)\psi }_{\text {electron}} - \underbrace {eQ\bar {\psi }\gamma ^\mu \psi A_\mu }_{\text {interaction}} - \underbrace {\frac {1}{4}F_{\mu \nu }F^{\mu \nu }}_{\text {photon}}. \end{equation}</div><a 
- id="x1-14001r12"></a>
+<div class="mathjax-env mathjax-equation*">\begin{equation*} \mathcal {L} = \underbrace {\bar {\psi }(i\gamma ^\mu \partial _\mu - m)\psi }_{\text {electron}} - \underbrace {eQ\bar {\psi }\gamma ^\mu \psi A_\mu }_{\text {interaction}} - \underbrace {\frac {1}{4}F_{\mu \nu }F^{\mu \nu }}_{\text {photon}}. \end{equation*}</div>
 <p>   The three pieces of the Lagrangian correspond directly to the three ingredients listed above. Before
 reaching the point where we can calculate amplitudes, we first need to understand the various terms
 entering these rules and where they come from.
