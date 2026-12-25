@@ -438,9 +438,9 @@ Model.
    
    <h4 class="likesubsectionHead"><a 
 href="#x1-14000" id="x1-14000">Feynman Diagrams</a></h4>
-<p>For experiments, the important quantity is the so-called <span class="mathjax-inline">\(S\)</span>-matrix, which connects incoming and outgoing
-states and yields the transition amplitudes used to calculate observables such as cross sections and
-decay rates.
+<p>For experiments, a very important quantity is the so-called <span class="mathjax-inline">\(S\)</span>-matrix, which connects incoming and
+outgoing states and yields the transition amplitudes used to calculate observables such as cross sections
+and decay rates.
 </p> 
 <p>   Luckily for us, each term in the Lagrangian corresponds to Feynman rules which can be used to
 calculate quantum-mechanical amplitudes.
@@ -1111,7 +1111,7 @@ particle, we have </p>
 <p>   The standard trick is to employ invariant quantities in addition to conservation of energy and
 momentum. Using </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} p_2^2 &amp;= (P - p_1)^2 \\ &amp;= P^2 + p_1^2 - 2 P \cdot p_1 \\ &amp;= M^2 + m_1^2 - 2 \left ( M \cdot E_1 - 0 \cdot \mathbf {p}_1 \right ) . \end {aligned} \end{equation}</div><a 
- id="x1-32001r48"></a> Since <span class="mathjax-inline">\(p_2^2 = m^2\)</span> we obtain <div class="mathjax-env mathjax-equation">\begin{equation} E_1 = \frac {M^2 + m_1^2 - m_2^2}{2M}, \end{equation}</div><a 
+ id="x1-32001r48"></a> Since <span class="mathjax-inline">\(p_2^2 = m_2^2\)</span> we obtain <div class="mathjax-env mathjax-equation">\begin{equation} E_1 = \frac {M^2 + m_1^2 - m_2^2}{2M}, \end{equation}</div><a 
  id="x1-32002r49"></a> and <div class="mathjax-env mathjax-equation">\begin{equation} E_2 = M - E_1 = \frac {M^2 + m_2^2 - m_1^2}{2M} . \end{equation}</div><a 
  id="x1-32003r50"></a>
 <p>   For the three-momenta <span class="mathjax-inline">\(|\mathbf {p}_1|= |\mathbf {p}_2| = |\mathbf {p}|\)</span> we have </p> 
@@ -1218,13 +1218,14 @@ href="#x1-37000" id="x1-37000">The Invariant Matrix Element</a></span>
    If the particles do not interact at all, <span class="mathjax-inline">\(\hat {\mathcal {S}}\)</span> is simply the identity operator <span class="mathjax-inline">\(\hat {I}\)</span>. We isolate the interesting
 interaction part by defining the transition operator <span class="mathjax-inline">\(\hat {\mathcal {T}}\)</span>: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \hat {\mathcal {S}} &amp;= \hat {I} - i \hat {\mathcal {T}}, \\ S_{fi} &amp;= \delta _{fi} - i T_{fi}. \end {aligned} \end{equation}</div><a 
- id="x1-37001r7"></a> We want to use the square of <span class="mathjax-inline">\(\hat {\mathcal {T}}\)</span> to obtain the
-transition amplitudes, but to do so it needs to be normalised to unity. Therefore, we connect the
-invariant matrix element <span class="mathjax-inline">\(\mathcal {M}\)</span> with the transition matrix element <span class="mathjax-inline">\(T_{fi}\)</span> as follows: <div class="mathjax-env mathjax-equation">\begin{equation} T_{fi} = (2\pi )^4 \delta ^{(4)}(P_f - P_i) \frac {1}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
- id="x1-37002r8"></a> Here we have extracted a
-factor <span class="mathjax-inline">\((2\pi )^4 \delta ^{(4)}(P_f - P_i)\)</span> for the overall four-momentum conservation and we use the normalisation from Eq. (<a 
-href="#x1-36003r6">2.6<!--tex4ht:ref: eq:mult_norm --></a>). The
-<span class="mathjax-inline">\(S\)</span>-matrix can therefore be written as: <div class="mathjax-env mathjax-equation">\begin{equation} S_{fi} = \delta _{fi} - \frac {i(2\pi )^4 \delta ^{(4)}(P_f - P_i)}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
+ id="x1-37001r7"></a> We want to use the modulus squared of <span class="mathjax-inline">\(T_{fi}\)</span> to obtain
+the transition probabilities (and rates), so each external state needs to be normalised to one particle in
+volume <span class="mathjax-inline">\(V\)</span> rather than <span class="mathjax-inline">\(2E\)</span> particles per unit volume. Therefore, we connect the invariant matrix element <span class="mathjax-inline">\(\mathcal {M}_{fi}\)</span>
+with the transition matrix element <span class="mathjax-inline">\(T_{fi}\)</span> as follows: <div class="mathjax-env mathjax-equation">\begin{equation} T_{fi} = (2\pi )^4 \delta ^{(4)}(P_f - P_i) \frac {1}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
+ id="x1-37002r8"></a> Here we have extracted a factor <span class="mathjax-inline">\((2\pi )^4 \delta ^{(4)}(P_f - P_i)\)</span> for the overall
+four-momentum conservation and we use the normalisation from Eq. (<a 
+href="#x1-36003r6">2.6<!--tex4ht:ref: eq:mult_norm --></a>). The <span class="mathjax-inline">\(S\)</span>-matrix can therefore
+be written as: <div class="mathjax-env mathjax-equation">\begin{equation} S_{fi} = \delta _{fi} - \frac {i(2\pi )^4 \delta ^{(4)}(P_f - P_i)}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
  id="x1-37003r9"></a>
 <p>   For brevity, we define the reduced matrix element <span class="mathjax-inline">\(W_{fi}\)</span> as: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} W_{fi} = \frac {1}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}, \end{equation}</div><a 
@@ -1247,7 +1248,7 @@ and the final state is given by <span class="mathjax-inline">\(n\)</span> partic
 Rule in a relativistic setting (Appendix <a 
 href="#x1-125000B">B<!--tex4ht:ref: sec:Appendix_Decay_rate --></a>), the formula for the differential decay rate is:
 </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:diff_decay_rate} \Gamma _{fi} = \frac {(2\pi )^4 \delta ^{(4)} (P_i - P_f)}{2E_p} |\mathcal {M}_{fi}|^2 \prod _{i=1}^{n} \frac {d^3 \mathbf {p}_i}{(2\pi )^3 (2E_i)}. \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:diff_decay_rate} d\Gamma _{fi} = \frac {(2\pi )^4 \delta ^{(4)} (P_i - P_f)}{2E_p} |\mathcal {M}_{fi}|^2 \prod _{i=1}^{n} \frac {d^3 \mathbf {p}_i}{(2\pi )^3 (2E_i)}. \end{equation}</div><a 
  id="x1-38001r12"></a>
 <p>   The above formula deserves some comments. </p> 
 
@@ -1273,7 +1274,7 @@ href="#x1-125000B">B<!--tex4ht:ref: sec:Appendix_Decay_rate --></a>), the formul
 </li></ul>
 <p>   When a particle can decay via various decay modes, <span class="mathjax-inline">\(\Gamma _i\)</span> are the <i>partial</i> decay rates corresponding to
 each decay mode <span class="mathjax-inline">\(i\)</span> and the total decay rate is <span class="mathjax-inline">\(\Gamma = \sum _i \Gamma _i\)</span>. The quantity </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \mathrm {BR} = \frac {\Gamma _i}{\Gamma }. \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \mathrm {BR}_i = \frac {\Gamma _i}{\Gamma } \end{equation}</div><a 
  id="x1-38005r16"></a> is called the branching ratio for the mode
 labelled with <span class="mathjax-inline">\(i\)</span>.
 <p>   <figure class="figure"> 
@@ -1309,7 +1310,7 @@ see figure <a
 href="#x1-38006r2">2.2<!--tex4ht:ref: fig:2BodyDecay --></a>, is </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \Gamma _{fi} = \frac {|\boldsymbol {p}^*|}{32 \pi ^2 M^2} \int |{\mathcal {M}}_{fi}|^2 d\Omega ^*. \label {eq:decayrate} \end{equation}</div><a 
  id="x1-39001r17"></a>
-<p>   Here, <span class="mathjax-inline">\(|\boldsymbol {p}^*| = |\boldsymbol {p}_1| = |\boldsymbol {p}_2|\)</span> denotes the magnitude of the momentum of each final-state particles in the rest frame of the
+<p>   Here, <span class="mathjax-inline">\(|\boldsymbol {p}^*| = |\boldsymbol {p}_1| = |\boldsymbol {p}_2|\)</span> denotes the magnitude of the momentum of each final-state particle in the rest frame of the
 decaying particle. In section <a 
 href="#x1-310001.6">1.6<!--tex4ht:ref: sec:Four_Momentum --></a> we derived the following equation: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} |\boldsymbol {p}^*| = \frac {1}{2M} \sqrt {[M^2 - (m_1+m_2)^2]\, [M^2 - (m_1-m_2)^2]}. \end{equation}</div><a 
@@ -1349,7 +1350,7 @@ href="#XDemtroder:2022afs">10</a>].                                     </span><
 unit volume), to which we aim another bunch of particles of type <span class="mathjax-inline">\(B\)</span>, with number density <span class="mathjax-inline">\(\rho _B\)</span> and
 velocity <span class="mathjax-inline">\(v\)</span>, as shown in figure <a 
 href="#x1-40002r4">2.4<!--tex4ht:ref: fig:CrossSectionSketch2 --></a>. The total number of scattering events is proportional to
-the particle densities <span class="mathjax-inline">\(\rho _A\)</span>, <span class="mathjax-inline">\(\rho _B\)</span>, the lengths of the bunches <span class="mathjax-inline">\(l_A\)</span>, <span class="mathjax-inline">\(l_B\)</span>, and the area <span class="mathjax-inline">\(A\)</span> common to the two
+the particle densities <span class="mathjax-inline">\(\rho _A\)</span>, <span class="mathjax-inline">\(\rho _B\)</span>, the lengths of the bunches <span class="mathjax-inline">\(l_A\)</span>, <span class="mathjax-inline">\(l_B\)</span>, and the area <span class="mathjax-inline">\(\mathcal {A}\)</span> common to the two
 bunches.
 </p> 
 <p>   <figure class="figure"> 
@@ -1378,7 +1379,7 @@ href="#XPeskin:1995ev">11</a>].                                                 
 <p>   The cross section <span class="mathjax-inline">\(\sigma \)</span> is the total number of scattering events <span class="mathjax-inline">\(N\)</span> (of whatever type) divided by the
 product of all these quantities [<a 
 href="#XPeskin:1995ev">11</a>]: </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \sigma = \frac {N}{\rho _A \rho _B l_A l_B A}. \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \sigma = \frac {N}{\rho _A \rho _B l_A l_B \mathcal {A}}. \end{equation}</div><a 
  id="x1-40003r19"></a> The cross section has units of area. It can be seen as the effective
 area of a “piece” taken out from one of the bunches by each particle in the other bunch, which then
 becomes part of the final state.
@@ -1432,11 +1433,11 @@ href="#x1-41001r5">2.5<!--tex4ht:ref: fig:Mandelstam --></a>), it is convenient 
 kinematics using the Mandelstam variables.
 </p> 
 <p>   The Mandelstam variables are defined as </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;s = (p_1^\mu +p_2^\mu )^2 = (p_3^\mu +p_4^\mu )^2, \\ &amp;t = (p_1^\mu - p_3^\mu )^2 = (p_2^\mu - p_4^\mu )^2, \\ &amp;u = (p_1^\mu - p_4^\mu )^2 = (p_2^\mu - p_3^\mu )^2, \end {aligned} \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;s = (p_1+p_2)^2 = (p_3+p_4)^2, \\ &amp;t = (p_1 - p_3)^2 = (p_2 - p_4)^2, \\ &amp;u = (p_1 - p_4)^2 = (p_2 - p_3)^2, \end {aligned} \end{equation}</div><a 
  id="x1-42001r26"></a> and are Lorentz invariant.
 <p>   They follow from the conservation of four-momentum: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} p_1^\mu +p_2^\mu = p_3^\mu +p_4^\mu . \end{equation}</div><a 
- id="x1-42002r27"></a> From this, we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;(p_1^\mu +p_2^\mu )^2 = (p_3^\mu +p_4^\mu )^2 = s,\\ &amp;p_1^\mu -p_3^\mu = p_4^\mu - p_2^\mu \implies (p_1^\mu - p_3^\mu )^2 = (p_2^\mu - p_4^\mu )^2 = t,\\ &amp;p_1^\mu -p_4^\mu = p_3^\mu - p_2^\mu \implies (p_1^\mu - p_4^\mu )^2 = (p_2^\mu - p_3^\mu )^2 = u. \end {aligned} \end{equation}</div><a 
+ id="x1-42002r27"></a> From this, we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;(p_1+p_2)^2 = (p_3+p_4)^2 = s,\\ &amp;p_1^\mu -p_3^\mu = p_4^\mu - p_2^\mu \implies (p_1 - p_3)^2 = (p_2 - p_4)^2 = t,\\ &amp;p_1^\mu -p_4^\mu = p_3^\mu - p_2^\mu \implies (p_1 - p_4)^2 = (p_2 - p_3)^2 = u. \end {aligned} \end{equation}</div><a 
  id="x1-42003r28"></a>
                                                                                         
                                                                                         
@@ -1444,7 +1445,7 @@ kinematics using the Mandelstam variables.
 <p>   <span style="display: hidden">\(\nextSection \)</span></p> 
 <h3 class="sectionHead"><span class="titlemark">3   </span> <a 
 href="#QQ2-1-51" id="x1-430003">Maxwell’s Equations and the Photon</a></h3>
-<p>   In this section we will take a look at the Maxwell’s equations, a familiar set of relativistic equations
+<p>   In this section we will take a look at Maxwell’s equations, a familiar set of relativistic equations
 governing electromagnetic fields. The main focus will be on <i>gauge invariance</i> and especially on how it
 allows us to derive the properties of the photon.
    
@@ -1458,11 +1459,11 @@ href="#QQ2-1-52" id="x1-440003.1">Covariant Formulation of Maxwell’s Equations
 local charge density and <span class="mathjax-inline">\(\boldsymbol {J}\)</span> is the current density.
 <p>   These equations can be rewritten in a Lorentz invariant form, using the following procedure.
 </p> 
-<p>   We take <span class="mathjax-inline">\(\frac {\partial }{\partial t}\)</span> of the first equation and the divergence <span class="mathjax-inline">\(\boldsymbol {\nabla }\)</span> of the second equation and add them together.
-Since the divergence of a curl is zero (<span class="mathjax-inline">\(\boldsymbol {\nabla } \cdot (\boldsymbol {\nabla } \times \boldsymbol {A})=0\)</span>) and we can exchange the order of <span class="mathjax-inline">\(\frac {\partial }{\partial t}\)</span> and <span class="mathjax-inline">\(\boldsymbol {\nabla }\)</span> (Schwarz’s
-theorem), we obtain the local conservation of charge: </p> 
+<p>   We take <span class="mathjax-inline">\(\frac {\partial }{\partial t}\)</span> of the first equation and the divergence <span class="mathjax-inline">\(\boldsymbol {\nabla } \cdot \)</span> of the second equation and add them
+together. Since the divergence of a curl is zero (<span class="mathjax-inline">\(\boldsymbol {\nabla } \cdot (\boldsymbol {\nabla } \times \boldsymbol {A})=0\)</span>) and we can exchange the order of <span class="mathjax-inline">\(\frac {\partial }{\partial t}\)</span> and <span class="mathjax-inline">\(\boldsymbol {\nabla }\)</span>
+(Schwarz’s theorem), we obtain the local conservation of charge: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {\partial \rho }{\partial t} + \boldsymbol {\nabla } \cdot \boldsymbol {J} = 0. \end {aligned} \end{equation}</div><a 
- id="x1-44002r2"></a> The <span class="mathjax-inline">\(\rho \)</span> and <span class="mathjax-inline">\(\boldsymbol {J}\)</span> constitute a four-vector
+ id="x1-44002r2"></a> <span class="mathjax-inline">\(\rho \)</span> and <span class="mathjax-inline">\(\boldsymbol {J}\)</span> constitute a four-vector
 <span class="mathjax-inline">\(J^\mu = (\rho ,\boldsymbol {J})\)</span>.
 <p>   The third equation implies that we can write <span class="mathjax-inline">\(\boldsymbol {B}\)</span> as the curl of a vector potential <span class="mathjax-inline">\(\boldsymbol {A}\)</span> </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \boldsymbol {B} = \boldsymbol {\nabla } \times \boldsymbol {A}. \end {aligned} \end{equation}</div><a 
@@ -1577,11 +1578,11 @@ the “longitudinal” state <span class="mathjax-inline">\(\epsilon ^{(3)\mu }\
  id="x1-46012r33"></a> so we still have a redundant degree of freedom that we need
 to eliminate.
 <p>   We can employ the additional gauge freedom and work in the <i>Radiation gauge</i>: </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:radiation_gauge} A^0 =0,\\boldsymbol {\nabla \cdot A} = 0, \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:radiation_gauge} A^0 =0,\\boldsymbol {\nabla } \cdot \boldsymbol {A} = 0, \end{equation}</div><a 
  id="x1-46013r34"></a> which implies the
 Lorenz gauge <span class="mathjax-inline">\(\partial _\mu A^\mu = 0\)</span>.
 <p>   From </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \boldsymbol {\nabla } \cdot \boldsymbol {A} = 0 \implies -i \boldsymbol {\epsilon } \cdot \boldsymbol {p} \, e^{-ip_\mu x^\mu } = 0, \end {aligned} \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \boldsymbol {\nabla } \cdot \boldsymbol {A} = 0 \implies +i \boldsymbol {\epsilon } \cdot \boldsymbol {p} \, e^{-ip_\mu x^\mu } = 0, \end {aligned} \end{equation}</div><a 
  id="x1-46014r35"></a> one has <div class="mathjax-env mathjax-equation">\begin{equation} \boldsymbol {\epsilon } \cdot \boldsymbol {p} = 0. \end{equation}</div><a 
  id="x1-46015r36"></a>
 <p>   If we take the photon moving along the z-axis </p> 
@@ -1772,10 +1773,10 @@ href="#x1-52002r34">4.34<!--tex4ht:ref: eq:DiracCovariant --></a> is called the 
 equation.
 <p>   It is worth noticing that the Dirac equation is actually four differential equations coupling the four
 components of <span class="mathjax-inline">\(\psi \)</span>. The four equations, <span class="mathjax-inline">\(j=1,2,3,4\)</span>, can be written as </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:Dirac_algebraic} \sum \limits _{k=1}^4 \left [\sum \limits _{\mu =0}^3 (i \gamma ^\mu _{jk} \partial _\mu - m \delta _{jk}) \right ] \psi _k = 0. \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:Dirac_algebraic} \sum \limits _{k=1}^4 \left [\left (\sum \limits _{\mu =0}^3 i \gamma ^\mu _{jk} \partial _\mu \right ) - m \delta _{jk} \right ] \psi _k = 0. \end{equation}</div><a 
  id="x1-52005r37"></a>
 <p>   Using the properties of the <span class="mathjax-inline">\(\alpha \)</span> and <span class="mathjax-inline">\(\beta \)</span> matrices we can work out: </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp; (\gamma ^0)^2 = I, \\ &amp; (\gamma ^i)^2 = \beta (\alpha _i \beta ) \alpha _i = - \beta (\beta \alpha _i) \alpha _i = -I, \\ &amp; \gamma ^0 \gamma ^i = \beta (\beta \alpha _i) = - \beta (\alpha _i \beta ) = - (\beta \alpha _i) \beta = - \gamma ^i \gamma ^0, \\ &amp; \gamma ^i \gamma ^j = (\beta \alpha _i) (\beta \alpha _j) = - \beta \beta \alpha _i \alpha _j = \beta \beta \alpha _j \alpha _i \\ &amp; = -(\beta \alpha _j) (\beta \alpha _i) = - \gamma ^j \gamma ^i. \end {aligned} \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp; (\gamma ^0)^2 = I, \\ &amp; (\gamma ^i)^2 = \beta (\alpha _i \beta ) \alpha _i = - \beta (\beta \alpha _i) \alpha _i = -I, \\ &amp; \gamma ^0 \gamma ^i = \beta (\beta \alpha _i) = - \beta (\alpha _i \beta ) = - (\beta \alpha _i) \beta = - \gamma ^i \gamma ^0, \\ &amp; \gamma ^i \gamma ^j = (\beta \alpha _i) (\beta \alpha _j) = - \beta \beta \alpha _i \alpha _j = \beta \beta \alpha _j \alpha _i \\ &amp; = -(\beta \alpha _j) (\beta \alpha _i) = - \gamma ^j \gamma ^i \quad (i \neq j). \end {aligned} \end{equation}</div><a 
  id="x1-52006r38"></a> All these can be written in short
 notation as <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:gamma_clifford} \{ \gamma ^\mu , \gamma ^\nu \} = \gamma ^\mu \gamma ^\nu + \gamma ^\nu \gamma ^\mu = 2 g^{\mu \nu } I. \end{equation}</div><a 
  id="x1-52007r39"></a>
@@ -2164,7 +2165,7 @@ helicity and chirality are both Lorentz invariant and conserved. We will be usin
 for chirality and positive/negative (<span class="mathjax-inline">\(\uparrow \)</span>, <span class="mathjax-inline">\(\downarrow \)</span>) for helicity.
 </p> 
 <p>   For a massive particle the positive and negative helicity eigenstates can be expressed as a mixture of
-right and left chiral eigenstates: </p> 
+fixed right- and left-chiral eigenstates <span class="mathjax-inline">\(u_R, u_L\)</span>: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} u_\uparrow = \frac {1}{2} \bigg (1+\frac {|\boldsymbol {p}|}{E+m}\bigg ) u_R + \frac {1}{2} \bigg (1-\frac {|\boldsymbol {p}|}{E+m}\bigg ) u_L, \end{equation}</div><a 
  id="x1-59002r89"></a> where the coefficients give the relative weights of the right- and
 left-chiral components. Similarly, the left and right chiral particle eigenstates can be expressed as
@@ -2214,7 +2215,7 @@ href="#x1-60007r98">4.98<!--tex4ht:ref: eq:ChiralityHelicityMassless --></a> wou
  id="x1-61004r102"></a>
 Similarly for <span class="mathjax-inline">\(u_R\)</span>.
 <p>   Substituting in the equation for the massive case gives : </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} - Eu_L &amp;= \sigma \cdot \mathbf {p} \, u_L - m\, u_R, \\ E u_R &amp;= \sigma \cdot \mathbf {p}\, u_R + m\, u_L. \end {aligned} \end{equation}</div><a 
+<div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} - E u_L &amp;= \boldsymbol {\sigma } \cdot \mathbf {p} \, u_L - m\, u_R, \\ E u_R &amp;= \boldsymbol {\sigma } \cdot \mathbf {p}\, u_R + m\, u_L. \end {aligned} \end{equation}</div><a 
  id="x1-61005r103"></a> These equations are coupled via the mass
 term, in other words the mass acts as the mixing of left and right chiral states. This kind of mass term
 is called a <i>Dirac mass</i> term.
