@@ -2240,10 +2240,9 @@ components.
 <h3 class="sectionHead"><span class="titlemark">5   </span> <a 
 href="#QQ2-1-67" id="x1-550005">Lagrangian Formalism and QED</a></h3>
 <p>   In this chapter, we will introduce the basics of the Lagrangian formalism. We will then discuss
-Noether’s theorem and the concept of local gauge symmetry, which is central to the modern
-approach to particle physics and the origin of interaction terms. After establishing the structure
-of the theory, in the following chapters, we will introduce Feynman rules and proceed to
-calculations.
+Noether’s theorem and the concept of local gauge symmetry, which is central to the modern approach to
+particle physics and the origin of interaction terms. After establishing the structure of the theory, we
+will introduce Feynman rules in the following chapters
    
    </p> 
 
@@ -2290,9 +2289,9 @@ For fermions we have </p>
 chapters. The fields can be seen as a superposition of these solutions. The difference with
 respect to a classical treatment of superposition of solutions is that the coefficients appearing
 in front of them are operators: <span class="mathjax-inline">\(a_{\mathbf {p},s}\)</span> (annihilates a particle), <span class="mathjax-inline">\(a^\dagger _{\mathbf {p},s}\)</span> (creates a particle), <span class="mathjax-inline">\(b_{\mathbf {p},s}\)</span> (annihilates
-                                                                                        
-                                                                                        
 an antiparticle), and <span class="mathjax-inline">\(b^\dagger _{\mathbf {p},s}\)</span> (creates an antiparticle). We therefore say that the field operator <span class="mathjax-inline">\(\psi \)</span>
+                                                                                        
+                                                                                        
 <i>destroys</i> a particle associated with <span class="mathjax-inline">\(u^s(p) e^{-ipx}\)</span> and <i>creates</i> an antiparticle associated with <span class="mathjax-inline">\(v^s(p) e^{ipx}\)</span>. Conversely, the
 operator <span class="mathjax-inline">\(\bar {\psi }(x)\)</span> <i>creates</i> a particle associated with <span class="mathjax-inline">\(\bar {u}^s(p) e^{ipx}\)</span> and <i>destroys</i> an antiparticle associated with
 <span class="mathjax-inline">\(\bar {v}^s(p) e^{-ipx}\)</span>.
@@ -2317,15 +2316,15 @@ density</i>. We define the action for a relativistic field theory as: </p>
  id="x1-57001r6"></a> where <div class="mathjax-env mathjax-equation">\begin{equation} L = \int \mathcal {L} \, d^3\boldsymbol {x}. \end{equation}</div><a 
  id="x1-57002r7"></a> Here, <span class="mathjax-inline">\(\mathcal {L}\)</span> is the Lagrangian density,
 though we will simply call it the Lagrangian throughout most of this course. <span class="mathjax-inline">\(\mathcal {L}\)</span> is a function of the fields
-and their derivatives, <span class="mathjax-inline">\(\mathcal {L}(\phi _i, \partial _\mu \phi _i)\)</span>. The field-theoretic equivalent of the Euler–Lagrange equation yielding the
-equations of motion is <div class="mathjax-env mathjax-equation">\begin{equation} \partial _\mu \left ( \frac {\partial \mathcal {L}}{\partial (\partial _\mu \phi _i)} \right ) - \frac {\partial \mathcal {L}}{\partial \phi _i} = 0. \end{equation}</div><a 
- id="x1-57003r8"></a> In relativistic field theory, the choice of the Lagrangian density <span class="mathjax-inline">\(\mathcal {L}\)</span> is largely
-axiomatic; one must begin somewhere.
+and their derivatives, <span class="mathjax-inline">\(\mathcal {L}(\phi _i, \partial _\mu \phi _i)\)</span>. The field equivalent of the Euler-Lagrange equation yielding the equations of
+motion is <div class="mathjax-env mathjax-equation">\begin{equation} \partial _\mu \left ( \frac {\partial \mathcal {L}}{\partial (\partial _\mu \phi _i)} \right ) - \frac {\partial \mathcal {L}}{\partial \phi _i} = 0. \end{equation}</div><a 
+ id="x1-57003r8"></a> In relativistic field theory, the choice of the Lagrangian density <span class="mathjax-inline">\(\mathcal {L}\)</span> is largely axiomatic; one
+must begin somewhere.
 <p>   Typically, one starts with a classical Lagrangian or Lagrangian density and then applies a procedure
-known as <i>canonical quantisation</i>. Canonical quantisation then involves promoting the canonical position
-and momentum variables to operators. In field theory, the classical fields and their conjugate momenta
-are promoted to operators. The resulting quantum theory can then be used to derive the Feynman
-rules.
+known as <i>canonical quantisation</i>. In field theory, the classical fields and their conjugate momenta are
+promoted to operators, as seen in the previous section. The resulting quantum theory can then be used
+to derive the Feynman rules. An alternative formalism introduced by Feynman is the <i>path
+integral</i>.
 </p> 
 <p>   In this course, we will omit most of the intermediate formal steps. We are mainly interested in the
 fact that there is a direct mapping between the Feynman diagram rules and the terms of the Lagrangian
@@ -2366,9 +2365,9 @@ href="#QQ2-1-71" id="x1-590005.2.2">Dirac Lagrangian</a></h5>
 <div class="mathjax-env mathjax-equation">\begin{equation} \mathcal {L} = \bar {\psi } \, i \gamma ^\mu \partial _\mu \psi - m \bar {\psi } \psi . \end{equation}</div><a 
  id="x1-59001r18"></a> The Dirac spinor <span class="mathjax-inline">\(\psi \)</span> is a four-component complex spinor. It therefore contains
 four complex components, corresponding to eight real degrees of freedom. In principle, one could
-                                                                                        
-                                                                                        
 describe the system using eight independent real fields, given by the real and imaginary parts of each
+                                                                                        
+                                                                                        
 component. However, it is more convenient to work directly with the four complex fields <span class="mathjax-inline">\(\psi _j\)</span> and their four
 complex conjugates. This is analogous to describing a complex number <span class="mathjax-inline">\(z\)</span>: instead of using <span class="mathjax-inline">\(\{\mathrm {Re}(z), \mathrm {Im}(z)\}\)</span>, one may
 equivalently use <span class="mathjax-inline">\(\{z, z^*\}\)</span>. In this case for one of the four complex fields and its complex conjugate we use <div class="mathjax-env mathjax-equation">\begin{equation} \psi _i = \frac {1}{\sqrt {2}}(\psi _a + i\psi _b), \\psi ^*_i = \frac {1}{\sqrt {2}}(\psi _a - i\psi _b), \end{equation}</div><a 
@@ -2449,9 +2448,9 @@ currents.
 <p>   Not all symmetries are covered by Noether’s theorem; in particular, it does not apply to
 discrete symmetries such as parity, time reversal, and charge conjugation (particle changing to
 anti-particle).
-                                                                                        
-                                                                                        
    
+                                                                                        
+                                                                                        
    </p> 
 
    <h4 class="subsectionHead"><span class="titlemark">5.4   </span> <a 
@@ -2524,12 +2523,12 @@ But this term is cancelled by the transformations of the interaction term <div c
 addition of a mass term <span class="mathjax-inline">\(\propto \frac {1}{2} A_\mu A^\mu \)</span> in the Lagrangian would have spoiled the gauge invariance of the
 theory.
    
-                                                                                        
-                                                                                        
    <h5 class="subsubsectionHead"><span class="titlemark">5.4.3   </span> <a 
 href="#QQ2-1-76" id="x1-640005.4.3">Reversing the Argument, Gauge Invariance Principle</a></h5>
 <p>The term <i>gauge</i> (scale) symmetry is a bit of a historical misnomer that originates from Weyl’s attempt
 in 1918 to employ <i>scale</i> invariance in the metric tensor in an effort to unify electromagnetism and
+                                                                                        
+                                                                                        
 gravity. This attempt was unsuccessful, later Weyl applied the theory to the <i>local phase</i> symmetry of
 wave functions.
 </p> 
