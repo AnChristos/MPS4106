@@ -1082,19 +1082,13 @@ href="#x1-29000" id="x1-29000">The Invariant Matrix Element</a></span>
 interaction part by defining the transition operator <span class="mathjax-inline">\(\hat {\mathcal {T}}\)</span>: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \hat {\mathcal {S}} &amp;= \hat {I} - i \hat {\mathcal {T}}, \\ S_{fi} &amp;= \delta _{fi} - i T_{fi}. \end {aligned} \end{equation}</div><a 
  id="x1-29001r7"></a> We want to use the modulus squared of <span class="mathjax-inline">\(T_{fi}\)</span> to obtain
-the transition probabilities (and rates), so each external state needs to be normalised to one particle in
-volume <span class="mathjax-inline">\(V\)</span> rather than <span class="mathjax-inline">\(2E\)</span> particles per unit volume. Therefore, we connect the invariant matrix element <span class="mathjax-inline">\(\mathcal {M}_{fi}\)</span>
-with the transition matrix element <span class="mathjax-inline">\(T_{fi}\)</span> as follows: <div class="mathjax-env mathjax-equation">\begin{equation} T_{fi} = (2\pi )^4 \delta ^{(4)}(P_f - P_i) \frac {1}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
- id="x1-29002r8"></a> Here we have extracted a factor <span class="mathjax-inline">\((2\pi )^4 \delta ^{(4)}(P_f - P_i)\)</span> for the overall
-four-momentum conservation and we use the normalisation from Eq. (<a 
-href="#x1-28003r6">2.6<!--tex4ht:ref: eq:mult_norm --></a>). The <span class="mathjax-inline">\(S\)</span>-matrix can therefore
-be written as: <div class="mathjax-env mathjax-equation">\begin{equation} S_{fi} = \delta _{fi} - \frac {i(2\pi )^4 \delta ^{(4)}(P_f - P_i)}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
+the transition probabilities. We connect the invariant matrix element <span class="mathjax-inline">\(\mathcal {M}_{fi}\)</span> with the transition
+matrix element <span class="mathjax-inline">\(T_{fi}\)</span> as follows: <div class="mathjax-env mathjax-equation">\begin{equation} T_{fi} = (2\pi )^4 \delta ^{(4)}(P_f - P_i) \frac {1}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
+ id="x1-29002r8"></a> Here we have extracted a factor <span class="mathjax-inline">\((2\pi )^4 \delta ^{(4)}(P_f - P_i)\)</span> for the overall four-momentum
+conservation and we use the normalisation from Eq. (<a 
+href="#x1-28003r6">2.6<!--tex4ht:ref: eq:mult_norm --></a>). The <span class="mathjax-inline">\(S\)</span>-matrix can therefore be written as:
+<div class="mathjax-env mathjax-equation">\begin{equation} S_{fi} = \delta _{fi} - \frac {i(2\pi )^4 \delta ^{(4)}(P_f - P_i)}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}. \end{equation}</div><a 
  id="x1-29003r9"></a>
-<p>   For brevity, we define the reduced matrix element <span class="mathjax-inline">\(W_{fi}\)</span> as: </p> 
-<div class="mathjax-env mathjax-equation">\begin{equation} W_{fi} = \frac {1}{ \prod \limits _{i=1}^{n} (2E_{p_i} V)^{1/2} \prod \limits _{j=1}^{m} (2E_{q_j} V)^{1/2}} \mathcal {M}_{fi}, \end{equation}</div><a 
- id="x1-29004r10"></a> so that <span class="mathjax-inline">\(T_{fi} = (2\pi )^4 \delta ^{(4)}(P_f - P_i) W_{fi}\)</span>, and the <span class="mathjax-inline">\(S\)</span>-matrix element becomes:
-<div class="mathjax-env mathjax-equation">\begin{equation} S_{fi} = \delta _{fi} - i (2\pi )^4 \delta ^{(4)}(P_f - P_i) W_{fi}. \end{equation}</div><a 
- id="x1-29005r11"></a>
 <p>   The matrix element <span class="mathjax-inline">\(\mathcal {M}\)</span> is useful because it allows us to separate all the physics that depends on the
 details of the interaction (“dynamics”) from all the physics that does not (“kinematics”). It is important
 to note that by factoring out the normalisation constants and the four-momentum delta function, the
@@ -1112,7 +1106,7 @@ Rule in a relativistic setting (Appendix <a
 href="#x1-117000B">B<!--tex4ht:ref: sec:Appendix_Decay_rate --></a>), the formula for the differential decay rate is:
 </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:diff_decay_rate} d\Gamma _{fi} = \frac {(2\pi )^4 \delta ^{(4)} (P_i - P_f)}{2E_p} |\mathcal {M}_{fi}|^2 \prod _{i=1}^{n} \frac {d^3 \mathbf {p}_i}{(2\pi )^3 (2E_i)}. \end{equation}</div><a 
- id="x1-30001r12"></a>
+ id="x1-30001r10"></a>
 <p>   The above formula deserves some comments. </p> 
 
      <ul class="itemize1">
@@ -1124,11 +1118,11 @@ href="#x1-117000B">B<!--tex4ht:ref: sec:Appendix_Decay_rate --></a>), the formul
      <li class="itemize">
      <p>The factors <span class="mathjax-inline">\(d^3 \boldsymbol {p}_i / E_i\)</span> are Lorentz invariant. Consider a boost along the z-axis; then </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;d^3\boldsymbol {p}' = dp_x' dp_y' dp_z' = dp_x dp_y dp_z' = dp_x dp_y \frac {dp_z'}{dp_z} dp_z = \frac {dp_z'}{dp_z} d^3\boldsymbol {p}, \end {aligned} \end{equation}</div><a 
- id="x1-30002r13"></a> where <span class="mathjax-inline">\(dp_x' dp_y' = dp_x dp_y\)</span> since the boost
+ id="x1-30002r11"></a> where <span class="mathjax-inline">\(dp_x' dp_y' = dp_x dp_y\)</span> since the boost
      is on the z-axis. <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\frac {dp_z'}{dp_z} = \gamma \left (1 - \beta \frac {\partial E}{\partial p_z} \right ) = \gamma \left (1 - \beta \frac {p_z}{E} \right ) = \frac {1}{E} \gamma (E - \beta p_z) = \frac {E'}{E}. \end {aligned} \end{equation}</div><a 
- id="x1-30003r14"></a> where we used <span class="mathjax-inline">\(p'_z = \gamma (p_z - \beta E)\)</span> for the first equality, <span class="mathjax-inline">\(E^2 = p_x^2 + p_y^2 + p_z^2 + m^2\)</span> for the second, and <span class="mathjax-inline">\(E' = \gamma (E - \beta p_z)\)</span> for the last. Therefore
+ id="x1-30003r12"></a> where we used <span class="mathjax-inline">\(p'_z = \gamma (p_z - \beta E)\)</span> for the first equality, <span class="mathjax-inline">\(E^2 = p_x^2 + p_y^2 + p_z^2 + m^2\)</span> for the second, and <span class="mathjax-inline">\(E' = \gamma (E - \beta p_z)\)</span> for the last. Therefore
      <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;d^3\boldsymbol {p}' = \frac {E'}{E} d^3\boldsymbol {p} \implies \frac {d^3\boldsymbol {p}'}{E'} = \frac {d^3\boldsymbol {p}}{E}. \end {aligned} \end{equation}</div><a 
- id="x1-30004r15"></a>
+ id="x1-30004r13"></a>
      </li>
      <li class="itemize">
      <p>The factor <span class="mathjax-inline">\(1/(2E_p)\)</span> can be written as <span class="mathjax-inline">\(1/(2 \gamma M)\)</span>. Therefore, the rate <span class="mathjax-inline">\(\Gamma \)</span> is smaller by a factor <span class="mathjax-inline">\(\gamma \)</span> in a moving frame with
@@ -1138,7 +1132,7 @@ href="#x1-117000B">B<!--tex4ht:ref: sec:Appendix_Decay_rate --></a>), the formul
 <p>   When a particle can decay via various decay modes, <span class="mathjax-inline">\(\Gamma _i\)</span> are the <i>partial</i> decay rates corresponding to
 each decay mode <span class="mathjax-inline">\(i\)</span> and the total decay rate is <span class="mathjax-inline">\(\Gamma = \sum _i \Gamma _i\)</span>. The quantity </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \mathrm {BR}_i = \frac {\Gamma _i}{\Gamma } \end{equation}</div><a 
- id="x1-30005r16"></a> is called the branching ratio for the mode
+ id="x1-30005r14"></a> is called the branching ratio for the mode
 labelled with <span class="mathjax-inline">\(i\)</span>.
 <p>   <figure class="figure"> 
 
@@ -1172,12 +1166,12 @@ href="#x1-117000B">B<!--tex4ht:ref: sec:Appendix_Decay_rate --></a>) that the fo
 see figure <a 
 href="#x1-30006r2">2.2<!--tex4ht:ref: fig:2BodyDecay --></a>, is </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \Gamma _{fi} = \frac {|\boldsymbol {p}^*|}{32 \pi ^2 M^2} \int |{\mathcal {M}}_{fi}|^2 d\Omega ^*. \label {eq:decayrate} \end{equation}</div><a 
- id="x1-31001r17"></a>
+ id="x1-31001r15"></a>
 <p>   Here, <span class="mathjax-inline">\(|\boldsymbol {p}^*| = |\boldsymbol {p}_1| = |\boldsymbol {p}_2|\)</span> denotes the magnitude of the momentum of each final-state particle in the rest frame of the
 decaying particle. In section <a 
 href="#x1-230001.6">1.6<!--tex4ht:ref: sec:Four_Momentum --></a> we derived the following equation: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} |\boldsymbol {p}^*| = \frac {1}{2M} \sqrt {[M^2 - (m_1+m_2)^2]\, [M^2 - (m_1-m_2)^2]}. \end{equation}</div><a 
- id="x1-31002r18"></a>
+ id="x1-31002r16"></a>
    
    <h4 class="subsectionHead"><span class="titlemark">2.4   </span> <a 
 href="#QQ2-1-37" id="x1-320002.4">Cross Section</a></h4>
@@ -1243,14 +1237,14 @@ href="#XPeskin:1995ev">11</a>].                                                 
 product of all these quantities [<a 
 href="#XPeskin:1995ev">11</a>]: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \sigma = \frac {N}{\rho _A \rho _B l_A l_B \mathcal {A}}. \end{equation}</div><a 
- id="x1-32003r19"></a> The cross section has units of area. It can be seen as the effective
+ id="x1-32003r17"></a> The cross section has units of area. It can be seen as the effective
 area of a “piece” taken out from one of the bunches by each particle in the other bunch, which then
 becomes part of the final state.
 <p>   The differential cross section for a process with <span class="mathjax-inline">\(n\)</span> final-state particles is given by: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:cross_section_master} d\sigma = (2\pi )^4 \delta ^{(4)}(P_f - P_i) \frac {1}{4 I} |\mathcal {M}_{fi}|^2 \prod _{i=1}^{n} \frac {d^3 \mathbf {p}_i}{(2\pi )^3 2E_i}. \end{equation}</div><a 
- id="x1-32004r20"></a> Here <span class="mathjax-inline">\(I\)</span> is the
+ id="x1-32004r18"></a> Here <span class="mathjax-inline">\(I\)</span> is the
 Lorentz-invariant flux factor: <div class="mathjax-env mathjax-equation">\begin{equation} I \equiv \sqrt {(p_A \cdot p_B)^2 - m_A^2 m_B^2}. \end{equation}</div><a 
- id="x1-32005r21"></a> The factors <span class="mathjax-inline">\(I\)</span>, <span class="mathjax-inline">\(\mathcal {M}_{fi}\)</span>, and <span class="mathjax-inline">\(d^3 \mathbf {p}_i / (2E_i)\)</span> are all Lorentz invariant, which ensures that the
+ id="x1-32005r19"></a> The factors <span class="mathjax-inline">\(I\)</span>, <span class="mathjax-inline">\(\mathcal {M}_{fi}\)</span>, and <span class="mathjax-inline">\(d^3 \mathbf {p}_i / (2E_i)\)</span> are all Lorentz invariant, which ensures that the
 resulting cross section is independent of the reference frame.
    
    <h4 class="subsectionHead"><span class="titlemark">2.5   </span> <a 
@@ -1282,12 +1276,12 @@ href="#XParticleDataGroup">1</a>].                                          </sp
 href="#x1-33001r5">2.5<!--tex4ht:ref: fig:Mandelstam --></a>, the differential cross section is most easily
 expressed in the centre-of-mass frame: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;\boldsymbol {p}_1 + \boldsymbol {p}_2 = 0, \\ &amp;\boldsymbol {p}_3 + \boldsymbol {p}_4 = 0, \\ &amp; s = (E_1+E_2)^2 = (E_3+E_4)^2. \end {aligned} \end{equation}</div><a 
- id="x1-33002r22"></a> We define <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;|\boldsymbol {p}_1| = |\boldsymbol {p}_2| = |\boldsymbol {p}_i^*|, \\ &amp;|\boldsymbol {p}_3| = |\boldsymbol {p}_4| = |\boldsymbol {p}_f^*|, \end {aligned} \end{equation}</div><a 
- id="x1-33003r23"></a> where <span class="mathjax-inline">\(|\boldsymbol {p}_i^*|\)</span> and <span class="mathjax-inline">\(|\boldsymbol {p}_f^*|\)</span> are the magnitudes of the momenta of
+ id="x1-33002r20"></a> We define <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;|\boldsymbol {p}_1| = |\boldsymbol {p}_2| = |\boldsymbol {p}_i^*|, \\ &amp;|\boldsymbol {p}_3| = |\boldsymbol {p}_4| = |\boldsymbol {p}_f^*|, \end {aligned} \end{equation}</div><a 
+ id="x1-33003r21"></a> where <span class="mathjax-inline">\(|\boldsymbol {p}_i^*|\)</span> and <span class="mathjax-inline">\(|\boldsymbol {p}_f^*|\)</span> are the magnitudes of the momenta of
 the incoming and outgoing particles, respectively. <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;|\boldsymbol {p}_i^*| = \frac {1}{2\sqrt {s}} \sqrt {[s - (m_1-m_2)^2][s - (m_1+m_2)^2]}, \\ &amp;|\boldsymbol {p}_f^*| = \frac {1}{2\sqrt {s}} \sqrt {[s - (m_3-m_4)^2][s - (m_3+m_4)^2]}. \end {aligned} \end{equation}</div><a 
- id="x1-33004r24"></a> The differential cross section for a <span class="mathjax-inline">\(2 \rightarrow 2\)</span> process is then
+ id="x1-33004r22"></a> The differential cross section for a <span class="mathjax-inline">\(2 \rightarrow 2\)</span> process is then
 given by <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:crossrate} d\sigma = \frac {1}{64 \pi ^2 s} \frac {|\boldsymbol {p}^*_f|}{|\boldsymbol {p}_i^*|} |{\mathcal {M}}_{fi}|^2 d\Omega ^*. \end{equation}</div><a 
- id="x1-33005r25"></a>
+ id="x1-33005r23"></a>
    
    <h4 class="subsectionHead"><span class="titlemark">2.6   </span> <a 
 href="#QQ2-1-42" id="x1-340002.6">Mandelstam Variables</a></h4>
@@ -1297,11 +1291,11 @@ kinematics using the Mandelstam variables.
 </p> 
 <p>   The Mandelstam variables are defined as </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;s = (p_1+p_2)^2 = (p_3+p_4)^2, \\ &amp;t = (p_1 - p_3)^2 = (p_2 - p_4)^2, \\ &amp;u = (p_1 - p_4)^2 = (p_2 - p_3)^2, \end {aligned} \end{equation}</div><a 
- id="x1-34001r26"></a> and are Lorentz invariant.
+ id="x1-34001r24"></a> and are Lorentz invariant.
 <p>   They follow from the conservation of four-momentum: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} p_1^\mu +p_2^\mu = p_3^\mu +p_4^\mu . \end{equation}</div><a 
- id="x1-34002r27"></a> From this, we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;(p_1+p_2)^2 = (p_3+p_4)^2 = s,\\ &amp;p_1^\mu -p_3^\mu = p_4^\mu - p_2^\mu \implies (p_1 - p_3)^2 = (p_2 - p_4)^2 = t,\\ &amp;p_1^\mu -p_4^\mu = p_3^\mu - p_2^\mu \implies (p_1 - p_4)^2 = (p_2 - p_3)^2 = u. \end {aligned} \end{equation}</div><a 
- id="x1-34003r28"></a>
+ id="x1-34002r25"></a> From this, we obtain <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;(p_1+p_2)^2 = (p_3+p_4)^2 = s,\\ &amp;p_1^\mu -p_3^\mu = p_4^\mu - p_2^\mu \implies (p_1 - p_3)^2 = (p_2 - p_4)^2 = t,\\ &amp;p_1^\mu -p_4^\mu = p_3^\mu - p_2^\mu \implies (p_1 - p_4)^2 = (p_2 - p_3)^2 = u. \end {aligned} \end{equation}</div><a 
+ id="x1-34003r26"></a>
                                                                                         
                                                                                         
    
@@ -2704,8 +2698,8 @@ theory.
 href="#QQ2-1-79" id="x1-660006">Feynman Rules</a></h3>
 <p>   Making predictions for cross sections and decay rates means that we need a way to calculate the
 matrix element entering equations <a 
-href="#x1-31001r17">2.17<!--tex4ht:ref: eq:decayrate --></a> and <a 
-href="#x1-33005r25">2.25<!--tex4ht:ref: eq:crossrate --></a>. Feynman rules provide the final element we need in
+href="#x1-31001r15">2.15<!--tex4ht:ref: eq:decayrate --></a> and <a 
+href="#x1-33005r23">2.23<!--tex4ht:ref: eq:crossrate --></a>. Feynman rules provide the final element we need in
 order to achieve our goal of being able to calculate amplitudes for various processes and connect them to
 experimental results.
    
@@ -3317,7 +3311,7 @@ href="#Xthomson">5</a>].  </span></figcaption><!--tex4ht:label?: x1-79002r4 -->
 <p>   </figure>
 </p> 
 <p>   Using <a 
-href="#x1-33005r25">2.25<!--tex4ht:ref: eq:crossrate --></a> with <span class="mathjax-inline">\(|\boldsymbol {p_i^*}| = |\boldsymbol {p_f^*}|\)</span> we get: </p> 
+href="#x1-33005r23">2.23<!--tex4ht:ref: eq:crossrate --></a> with <span class="mathjax-inline">\(|\boldsymbol {p_i^*}| = |\boldsymbol {p_f^*}|\)</span> we get: </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {d \sigma }{d\Omega } = \frac {1}{64 \pi ^2 s} e^4 (1+\cos ^2 \theta ) = \frac {\alpha ^2}{4s}(1+\cos ^{2} {\theta }). \end {aligned} \end{equation}</div><a 
  id="x1-79003r17"></a> Here we used <span class="mathjax-inline">\(\alpha = e^2/4\pi \)</span>, where <span class="mathjax-inline">\(\alpha \)</span> is the fine structure constant defined in natural
 units. The differential cross section for the <span class="mathjax-inline">\(e^+ e^- \rightarrow \mu ^+ \mu ^-\)</span> process has been measured; see Figure <a 
@@ -3365,7 +3359,7 @@ identification efficiency.                                                      
 <p>   </figure>
 </p> 
 <p>   We now need to use <a 
-href="#x1-33005r25">2.25<!--tex4ht:ref: eq:crossrate --></a>. In this case </p> 
+href="#x1-33005r23">2.23<!--tex4ht:ref: eq:crossrate --></a>. In this case </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {|\boldsymbol {p}^*_f|}{|\boldsymbol {p}_i^*|} = \frac {|\boldsymbol {k}|}{E} = \beta . \end {aligned} \end{equation}</div><a 
  id="x1-80009r26"></a> Therefore, <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \frac {d \sigma }{d\Omega } &amp; = \frac {1}{64 \pi ^2 s} \beta {e^4} (2+ \beta ^2 \cos ^{2} {\theta } - \beta ^2)\\ &amp; = \frac {\alpha ^2}{4s}\beta (2+ \beta ^2 \cos ^{2} {\theta } - \beta ^2), \end {aligned} \end{equation}</div><a 
  id="x1-80010r27"></a> where we used <span class="mathjax-inline">\(\alpha = e^2/4\pi \)</span>. The total cross-section is given
@@ -3632,9 +3626,9 @@ Since the decay products have the same mass, <div class="mathjax-env mathjax-equ
  id="x1-83015r62"></a> Therefore, <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \sum \limits _{\mathrm {spins}} |\mathcal {M}|^2 &amp; = \frac {m_f^2}{v^2} \left [ 2 M_H^2 - 8 m_f^2 \right ] = 2 M_H^2 \frac {m_f^2}{v^2} \left [ 1 - \frac {4 m_f^2}{M_H^2} \right ]. \end {aligned} \end{equation}</div><a 
  id="x1-83016r63"></a> Now we need
 to use <a 
-href="#x1-31001r17">2.17<!--tex4ht:ref: eq:decayrate --></a>. We have <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} |\boldsymbol {p}^*| &amp; = \sqrt { \left ( \frac {M_H}{2} \right )^2 - m_f^2 } = \frac {1}{2} \sqrt {M_H^2 - 4m_f^2} = \frac {M_H}{2} \sqrt {1 - \frac {4m_f^2}{M_H^2}}. \end {aligned} \end{equation}</div><a 
+href="#x1-31001r15">2.15<!--tex4ht:ref: eq:decayrate --></a>. We have <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} |\boldsymbol {p}^*| &amp; = \sqrt { \left ( \frac {M_H}{2} \right )^2 - m_f^2 } = \frac {1}{2} \sqrt {M_H^2 - 4m_f^2} = \frac {M_H}{2} \sqrt {1 - \frac {4m_f^2}{M_H^2}}. \end {aligned} \end{equation}</div><a 
  id="x1-83017r64"></a> Plugging everything into (<a 
-href="#x1-31001r17">2.17<!--tex4ht:ref: eq:decayrate --></a>) and using <span class="mathjax-inline">\(\int d\Omega = 4 \pi \)</span>, we get <div class="mathjax-env mathjax-equation">\begin{equation} \Gamma _{fi} = N_c \frac {M_H}{8 \pi v^2 } m_f^2 \left [ 1 - \frac {4m_f^2}{M_H^2} \right ]^{3/2}, \end{equation}</div><a 
+href="#x1-31001r15">2.15<!--tex4ht:ref: eq:decayrate --></a>) and using <span class="mathjax-inline">\(\int d\Omega = 4 \pi \)</span>, we get <div class="mathjax-env mathjax-equation">\begin{equation} \Gamma _{fi} = N_c \frac {M_H}{8 \pi v^2 } m_f^2 \left [ 1 - \frac {4m_f^2}{M_H^2} \right ]^{3/2}, \end{equation}</div><a 
  id="x1-83018r65"></a> where we have
 included the colour factor <span class="mathjax-inline">\(N_c\)</span> (<span class="mathjax-inline">\(N_c = 1\)</span> for leptons and <span class="mathjax-inline">\(N_c = 3\)</span> for quarks, summing over the three final-state
 colours).
@@ -4085,7 +4079,7 @@ href="#x1-90011r5">8.5<!--tex4ht:ref: fig:Inverse_beta_helicity --></a>), <span 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} s = (E_1+E_2)^2 = (E_3+E_4)^2. \end {aligned} \end{equation}</div><a 
  id="x1-90014r34"></a>
 <p>   We want to use formula <a 
-href="#x1-33005r25">2.25<!--tex4ht:ref: eq:crossrate --></a>. Both incoming particles are taken to be massless, so <span class="mathjax-inline">\(|\boldsymbol {p}^*_i| = \frac {\sqrt {s}}{2}\)</span>. The outgoing
+href="#x1-33005r23">2.23<!--tex4ht:ref: eq:crossrate --></a>. Both incoming particles are taken to be massless, so <span class="mathjax-inline">\(|\boldsymbol {p}^*_i| = \frac {\sqrt {s}}{2}\)</span>. The outgoing
 muon has mass. In the centre-of-mass frame, the momentum relationships imply </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} |\boldsymbol {p}_3| = |\boldsymbol {p}_4| \implies \boldsymbol {p}_3^2 = \boldsymbol {p}_4^2 \implies E_3^2 - m_\mu ^2 = E_4^2 \implies E_3^2 - E_4^2 = m_\mu ^2. \end {aligned} \end{equation}</div><a 
  id="x1-90015r35"></a> But we also have <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} (E_3+E_4) = \sqrt {s}. \end {aligned} \end{equation}</div><a 
@@ -4176,7 +4170,7 @@ href="#x1-91008r7">8.7<!--tex4ht:ref: fig:antineutrino_Electron_ref --></a>) </p
  id="x1-91010r50"></a> Since <span class="mathjax-inline">\(s = 2p_1 \cdot p_2 = 4E^2\)</span> and <span class="mathjax-inline">\(u = -2p_1 \cdot p_4 = -2E^2(1+\cos \theta )\)</span>, where <span class="mathjax-inline">\(\theta \)</span> is the angle
 between the outgoing muon and the incoming electron, this process is not isotropic in the
 centre-of-mass frame. Plugging things into Eq. (<a 
-href="#x1-33005r25">2.25<!--tex4ht:ref: eq:crossrate --></a>) we obtain <div class="mathjax-env mathjax-equation">\begin{equation} d\sigma = \frac {1}{64 \pi ^2} \frac {1}{8} \frac {g_W^4 s}{M_W^4} (1+\cos \theta )^2 \, d\Omega . \end{equation}</div><a 
+href="#x1-33005r23">2.23<!--tex4ht:ref: eq:crossrate --></a>) we obtain <div class="mathjax-env mathjax-equation">\begin{equation} d\sigma = \frac {1}{64 \pi ^2} \frac {1}{8} \frac {g_W^4 s}{M_W^4} (1+\cos \theta )^2 \, d\Omega . \end{equation}</div><a 
  id="x1-91011r51"></a> We then integrate to obtain
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} \sigma &amp;= \frac {1}{64 \pi ^2} \frac {1}{8} \frac {g_W^4 s}{M_W^4} \int _0^{2\pi } d\phi \int _{-1}^1 (1+\cos \theta )^2 \, d(\cos \theta ) \\ &amp;= \frac {1}{32 \pi } \frac {1}{8} \frac {g_W^4 s}{M_W^4} \int _{-1}^1 (1+\cos \theta )^2 \, d(\cos \theta ) \\ &amp;= \frac {1}{32 \pi } \frac {1}{8} \frac {g_W^4 s}{M_W^4} \frac {8}{3} = \frac {1}{32 \pi } \frac {1}{3} \frac {g_W^4 s}{M_W^4} = \frac {G_F^2 s}{3\pi }. \end {aligned} \end{equation}</div><a 
  id="x1-91012r52"></a>
@@ -4308,7 +4302,7 @@ respect to the pion mass. We need to form <span class="mathjax-inline">\(p \cdot
 <div class="mathjax-env mathjax-equation">\begin{equation} \sum \limits _{\mathrm {spins}} |\mathcal {M}|^2 = \left [\frac {g_W}{2 M_W} \right ]^4 |V_{ud}|^2 f_\pi ^2 m_l^2 (m_\pi ^2 - m_l^2). \end{equation}</div><a 
  id="x1-92013r62"></a>
 <p>   We will use Eq. (<a 
-href="#x1-31001r17">2.17<!--tex4ht:ref: eq:decayrate --></a>). In the rest frame of the pion we have </p> 
+href="#x1-31001r15">2.15<!--tex4ht:ref: eq:decayrate --></a>). In the rest frame of the pion we have </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;p = (m_\pi , \boldsymbol {0}), \\ &amp;p_3 = (E_3, \boldsymbol {p}_3), \\ &amp;p_4 = (E_4, \boldsymbol {p}_4). \end {aligned} \end{equation}</div><a 
  id="x1-92014r63"></a> Since the neutrino is massless, <span class="mathjax-inline">\(|\boldsymbol {p}^*| = |\boldsymbol {p}_4| = E_4\)</span>. As the
 three-momentum of the pion is <span class="mathjax-inline">\(\boldsymbol {0}\)</span> and the neutrino mass is also <span class="mathjax-inline">\(0\)</span>, we can obtain <span class="mathjax-inline">\(E_4\)</span> quite easily from <span class="mathjax-inline">\(p_3^2 = (p - p_4)^2\)</span>: <div class="mathjax-env mathjax-equation">\begin{equation} \begin {aligned} &amp;p_3^2 = (p - p_4)^2 \implies p_3^2 = p^2 + p_4^2 - 2 p\cdot p_4\\ &amp;\implies m_l^2 = m_\pi ^2 - 2E_4 E_\pi + 2 \boldsymbol {p}_\pi \cdot \boldsymbol {p}_4 \implies m_l^2 = m_\pi ^2 - 2E_4 m_\pi . \end {aligned} \end{equation}</div><a 
@@ -4628,7 +4622,7 @@ tensors (<span class="mathjax-inline">\(g_{\mu \nu }\)</span> and <span class="m
  id="x1-97012r40"></a>
 <p>   In the centre-of-mass frame <span class="mathjax-inline">\(|\boldsymbol {p}^*| = |\boldsymbol {p}_3| = |\boldsymbol {p}_2|\)</span>; since the fermions are taken to be massless, this implies <span class="mathjax-inline">\(|\boldsymbol {p}^*| = E_2 = E_3 = \frac {M_X}{2}\)</span>. Since <span class="mathjax-inline">\(\int d\Omega = 4\pi \)</span>,
 Eq. (<a 
-href="#x1-31001r17">2.17<!--tex4ht:ref: eq:decayrate --></a>) gives </p> 
+href="#x1-31001r15">2.15<!--tex4ht:ref: eq:decayrate --></a>) gives </p> 
 <div class="mathjax-env mathjax-equation">\begin{equation} \label {eq:WeakBoson_Decay} \Gamma = \frac {g_X^2 M_X}{48 \pi } (c_V^2 + c_A^2). \end{equation}</div><a 
  id="x1-97013r41"></a>
    
